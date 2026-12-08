@@ -1,0 +1,1894 @@
+{
+ "content": [
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120471",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous croyez aux fantômes."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120472",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez déjà continué à manger après avoir trouvé un cheveu ou un poil dans votre nourriture."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120473",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez encore vos dents de sagesse."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120474",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez pris un selfie cette semaine."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120475",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez pleuré au cinéma récemment."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120476",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez les bras poilus."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120477",
+   "isInRoomOnly": false,
+   "task": "Levez la main si on vous a déjà demandé de vous taire au cinéma."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120479",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez un lit king size."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120480",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez déjà changé un pneu crevé."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120481",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez les cheveux blonds."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120482",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous vous êtes déjà baignés nus.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120483",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez déjà brandi une pancarte lors d’une manifestation."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120484",
+   "isInRoomOnly": false,
+   "task": "Levez la main si votre partenaire vous a déjà regardé faire pipi.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120486",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous n’avez PAS fait de lessive depuis plus d’une semaine."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "120487",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez déjà écrit un avis énervé sur Yelp."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120488",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez déjà vu Citizen Kane."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120489",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez déjà menti sur la personne pour qui vous avez voté.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120490",
+   "isInRoomOnly": false,
+   "task": "Levez la main s’il y a chez vous un animal mort et empaillé.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120491",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez une allergie alimentaire."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120492",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez les yeux marron."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120493",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous n’avez AUCUN piercing.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120496",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous possédez une paire de Crocs."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120497",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez déjà eu des points de suture."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120499",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous possédez quelque chose de la marque Nerf."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120500",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous portez du parfum ou de l’eau de Cologne aujourd’hui."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120502",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez mis un produit dans vos cheveux."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120503",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez déjà pleuré pendant un rendez-vous amoureux.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120504",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous êtes en train de boire une boisson alcoolisée.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120506",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous pratiquiez un sport au lycée.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120507",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous êtes ivres en ce moment.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120509",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez une bougie près de vos toilettes."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120511",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous vous êtes fait couper les cheveux récemment."
+  },
+  {
+   "appearance": "LATE",
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "120512",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous savez expliquer la règle de l’infield fly."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120513",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez déjà touché un serpent."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120514",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez déjà assisté à un match de catch professionnel."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120515",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez vu Steel Magnolias."
+  },
+  {
+   "appearance": "LATE",
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "120517",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez déjà porté une tenue de cheerleader."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120518",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous possédez un caquelon à fondue."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120520",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous dormez avec un doudou ou une peluche."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120521",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez déjà possédé un chapeau complètement loufoque."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "120522",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous n’avez JAMAIS eu de retenue au lycée.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120523",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous dormez parfois nu.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120524",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez un tatouage caché.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "120525",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous faites partie de la génération Y."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120527",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez des enfants."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120528",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez déjà volé le déjeuner de quelqu’un, par accident ou exprès."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120530",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous portez un bijou, quel qu’il soit."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120532",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous êtes déjà montés sur un skateboard."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120533",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez les fesses poilues.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120539",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous vous êtes déjà fait agresser et voler dans la rue.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120541",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez des fossettes."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120542",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous vous êtes un peu comportés comme des brutes à l’école."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120543",
+   "isInRoomOnly": false,
+   "task": "Levez la main si la police vous a déjà arrêté pour excès de vitesse.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120546",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous portez une sorte de « porte-bonheur »."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120547",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous faites du bénévolat quelque part."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120549",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous pensez avoir déjà vu un OVNI."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120551",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous parlez une autre langue que l’anglais."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120552",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous aimez ne serait-ce qu’un tout petit peu la musique de Taylor Swift."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120553",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous êtes déjà restés éveillés plus de 48 heures."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120554",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous possédez un maillot de hockey."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120555",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous vous êtes déjà fait mettre dehors d’un lieu, d’un événement, d’un restaurant, etc."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120556",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez déjà vomi en public."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120557",
+   "isInRoomOnly": false,
+   "task": "Levez la main si votre nom contient la lettre « W »."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120561",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez déjà travaillé comme baby-sitter."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120562",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous vous êtes déjà faufilés dans un cinéma sans payer."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120563",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez déjà eu une relation à distance.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120564",
+   "isInRoomOnly": false,
+   "task": "Levez la main si on vous appelle souvent par un surnom."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120647",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous aimez chanter."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120649",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez fait caca aujourd’hui."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120651",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez déjà volé quelque chose dans un magasin.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120652",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez actuellement un soutien-gorge chez vous.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120653",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous vous êtes douchés aujourd’hui."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120654",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous vous êtes déjà pris un coup de poing.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120655",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous aimez boire du whisky.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120657",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous regardez votre propre caca.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120658",
+   "isInRoomOnly": false,
+   "task": "Levez la main si, à l’âge adulte, vous avez déjà fait caca dans votre pantalon.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120659",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez bu de l’alcool avant 18 ans.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120660",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous vous êtes déjà endormis au cinéma."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120661",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez déjà vomi dans un avion.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120662",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez déjà eu le vomi de quelqu’un d’autre sur vos vêtements.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120663",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez déjà craché dans la nourriture de quelqu’un."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120664",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous aimez les jeux."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120665",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous dormez régulièrement 7 heures ou plus."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120666",
+   "isInRoomOnly": false,
+   "task": "Levez les mains si vous avez déjà porté des menottes, pour quelque raison que ce soit.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120667",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez déjà embrassé quelqu’un dès le premier rendez-vous.",
+   "x": false
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120668",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez déjà eu un accident de voiture."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120669",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous ne portez parfois pas de sous-vêtements.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120670",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez déjà fait pipi sous la douche.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120671",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez déjà donné votre sang."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120672",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez pété depuis le début de cette partie."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120673",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous êtes nés avant 1983."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120674",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous souhaitez avoir plus de cheveux."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120675",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous portez du rouge… quelque part."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120676",
+   "isInRoomOnly": false,
+   "task": "Levez la main si votre nom contient la lettre « A ». Le deuxième prénom compte aussi."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120677",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez besoin de lunettes ou de lentilles."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120678",
+   "isInRoomOnly": false,
+   "task": "Levez la main si votre nom de famille est plus long que votre prénom."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120679",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous n’aimez pas les chiens."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120680",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous n’avez PAS d’enfants… à votre connaissance.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120871",
+   "isInRoomOnly": false,
+   "task": "Levez la main s’il y a chez vous un coussin que vous ne voulez pas que les gens utilisent.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120872",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous savez quel goût a le pipi.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120875",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous êtes prêts à nous lire votre dernier message privé Instagram.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "120876",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous vous considérez comme de vrais patriotes américains ! YEEHAW !!!! USA ! USA ! USA !",
+   "x": false
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120880",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous cachez actuellement quelque chose à vos parents.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120881",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous êtes curieux de savoir quel goût a la chair humaine.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120882",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous souhaitez que vos fesses se comportent autrement."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120883",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous pensez pouvoir tuer un raton laveur dans un combat à la loyale.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120884",
+   "isInRoomOnly": false,
+   "task": "Levez la main si une figure d’autorité vous a déjà surpris en train de lui faire un doigt d’honneur.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120897",
+   "isInRoomOnly": false,
+   "task": "Levez la main s’il existe un meurtre dont vous pensez pouvoir vous tirer sans vous faire prendre.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120901",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous êtes prêts à sortir avec quelqu’un qui sent comme votre grand-mère.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120902",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous êtes prêts à donner un organe à quelqu’un avec qui vous ne sortez que depuis deux mois.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120903",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez déjà fait semblant de ne pas voir un ex en public.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120920",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous pensez avoir fait quelque chose qui mérite de vous retrouver dans un piège façon « Saw ».",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120921",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez déjà été d’accord avec le tueur d’un film d’horreur.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120922",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous pensez pouvoir vous glisser discrètement et avec succès dans les fesses de King Kong.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120923",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous vous êtes déjà pris un râteau devant vos amis.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120941",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous pensez que les Américains devraient manger plus d’insectes !!!"
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120942",
+   "isInRoomOnly": false,
+   "task": "Aucune raison particulière, mais levez la main si vous êtes donneurs d’organes… ?",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120944",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous souhaitez être considéré comme un « short king »."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120945",
+   "isInRoomOnly": false,
+   "task": "Levez la main si on vous a déjà trompé… mais qu’honnêtement, vous vous en fichiez.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120947",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous pensez que vous feriez un plutôt bon parrain de la mafia.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "Raise your hand in an interesting way.",
+   "id": "120948",
+   "isInRoomOnly": true,
+   "task": "Levez la main comme si vous aviez peur de lever la main."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120951",
+   "isInRoomOnly": false,
+   "task": "Levez la main si on vous a déjà dit « ce n’est pas un rendez-vous » alors que vous pensiez en avoir un.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120952",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez pleuré aujourd’hui."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120956",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous vous êtes déjà rongé les ongles et avez mangé un touuuut petit peu trop de chair humaine.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120957",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous souhaitez pouvoir muer périodiquement comme un gros serpent tout en chair.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120963",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez tendance à prendre un accent quand vous êtes ivres.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120968",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez déjà imaginé ce que vous achèteriez avec un héritage si un membre de votre famille mourait.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120971",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous méritez de voir la lumière du paradis.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120972",
+   "isInRoomOnly": false,
+   "task": "Votre banque est en train de se faire braquer ! Levez la main si vous espérez être choisi comme otage.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120973",
+   "isInRoomOnly": true,
+   "task": "Levez la main si vous pensez pouvoir porter quelqu’un de cette pièce sur les épaules façon pompier.",
+   "x": false
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120974",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous vous considérez comme une diva qui vit pour le drama.",
+   "x": false
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120980",
+   "isInRoomOnly": false,
+   "task": "Levez la main si, dans une réalité où vous pourriez pondre vos propres œufs, vous les mangeriez.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121176",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez déjà eu envie de lécher la tête de quelqu’un pour faire sa toilette comme un chat.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121981",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si ça ne vous gêne pas de laisser tout le monde voir votre historique de recherche.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121999",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si cela fait moins de cinq ans que vous étiez encore dans un établissement scolaire."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122000",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous DÉTESTEZ les montagnes russes."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "122001",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous n’êtes allés que dans un seul autre pays et que ce pays est le Canada."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122003",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous êtes prêts à manger une aile de poulet en sauce tombée par terre dans votre cuisine."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122004",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous avez changé vos draps au cours des deux dernières semaines."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122005",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous connaissez plus de quelques mots de yiddish."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "Raise your hand in a particular style.",
+   "id": "122008",
+   "isInRoomOnly": true,
+   "starterContent": true,
+   "task": "Levez la main comme le petit cool de la classe qui répond à une question."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122009",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous mangez parfois des aliments en conserve DIRECTEMENT dans la boîte."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122010",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous possédez des sous-vêtements rouges, quels qu’ils soient.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122011",
+   "isInRoomOnly": true,
+   "starterContent": true,
+   "task": "Levez la main si vous savez actuellement dans quelle direction se trouve l’ouest par rapport à vous."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122013",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous avez déjà rencontré une religieuse."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122014",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous avez déjà touché une girafe."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122024",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous avez été nommés en l’honneur d’une personne précise."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122026",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous avez déjà porté de la vraie fourrure."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122027",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous connaissez la date d’anniversaire de tout le monde ici."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122029",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous savez faire du feu sans allumettes ni briquet."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "Raise your hand in a funny way.",
+   "id": "122030",
+   "isInRoomOnly": true,
+   "starterContent": true,
+   "task": "Levez la main comme si vous essayiez d’attraper un T-shirt lancé par un canon à T-shirts."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122031",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous avez déjà jeté des déchets dans l’océan."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122032",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous avez un peu l’impression que vous pourriez être le chef de ce groupe."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122033",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous passez plus souvent vos samedis soir chez vous qu’à sortir.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122076",
+   "isInRoomOnly": false,
+   "task": "Levez la main s’il y a probablement quelque chose en train de pourrir dans votre frigo."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122077",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous êtes jaloux des chats."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122078",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous pouvez faire 10 pompes."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122079",
+   "isInRoomOnly": false,
+   "task": "Levez la main si les haricots comptent beaucoup pour vous."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122080",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous faites entièrement confiance au service des ressources humaines de votre entreprise.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122081",
+   "isInRoomOnly": false,
+   "task": "Levez la main si, au fond de vous, vous savez que vous feriez un bon rappeur."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122082",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous savez, de tête, convertir des grammes en onces."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122083",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous DÉTESTEZ carrément les blagues et canulars."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122084",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous pensez qu’un burger au champignon portobello peut être rassasiant et délicieux."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122085",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous pensez pouvoir quitter tous les réseaux sociaux d’un coup pendant un an."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122086",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous pensez avoir plus d’argent liquide sur vous que les autres joueurs."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122087",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous pensez que vous seriez plutôt inutiles dans un monde post-apocalyptique."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122088",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous étiez encore scolarisés en 2005.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122089",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous n’hésitez pas à renvoyer un plat au restaurant."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122090",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous êtes prêts à flirter quand même avec quelqu’un venu à une soirée avec son conjoint.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122091",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous êtes du genre geek à avoir un arbre préféré."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122092",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez déjà menti sur le prix d’un cadeau."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122093",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez déjà menti sur votre CV.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122094",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez déjà goûté un peu de nourriture pour animaux juste pour savoir quel goût ça avait."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122095",
+   "isInRoomOnly": false,
+   "task": "Levez la main… si vous en avez envie !"
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122168",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous refusez de comprendre Shakespeare."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "Hold your hand at a certain height.",
+   "id": "122173",
+   "isInRoomOnly": true,
+   "starterContent": true,
+   "task": "Levez la main à la hauteur à laquelle vous tiendriez normalement un parapluie."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122177",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous êtes un peu constipés en ce moment.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122185",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous avez voté aux dernières élections.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122187",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous n’avez AUCUNE idée d’où les gens cool traînent."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122188",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous souhaitez emménager dans une résidence pour seniors dès maintenant."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122189",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si la vue du sang vous fait horreur.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "Raise your hand in an unusual way.",
+   "id": "122192",
+   "isInRoomOnly": true,
+   "starterContent": true,
+   "task": "Levez la main comme si vous étiez en train de « raise the roof »."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "122194",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous avez déjà menti dans votre déclaration d’impôts.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122197",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous pensez pouvoir changer un pneu sans chercher d’instructions."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122206",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous n’avez PAS l’intention de lancer un podcast."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122208",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous êtes certains de perdre un doigt en essayant d’utiliser un sabre laser."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122219",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous avez déjà embrassé à pleine bouche un barman ou un membre du personnel de salle.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122230",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous avez déjà menti en disant que vous aviez voté.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122231",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous résistez actuellement à l’envie de gratter un endroit embarrassant."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122232",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous trouvez attirant l’un des avatars de « Fakin’ It ».",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122260",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous pensez qu’il y a de la vie sur Mars."
+  },
+  {
+   "appearance": "LATE",
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "122266",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous ne rangez jamais votre chariot de supermarché."
+  },
+  {
+   "appearance": "LATE",
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "122270",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous avez une idée d’entreprise que vous pensez sincèrement pouvoir vendre dans Shark Tank."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122274",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous avez déjà appelé une émission de téléachat pour acheter quelque chose."
+  },
+  {
+   "appearance": "LATE",
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "122275",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous avez déjà reçu de l’argent grâce à une action collective en justice."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122277",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous pensez que vous vous en sortiriez bien dans Survivor."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122281",
+   "isInRoomOnly": false,
+   "starterContent": false,
+   "task": "Levez la main si vous pensez pouvoir convaincre les gens que vous vous appelez Scott."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122283",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous avez déjà demandé conseil à une IA."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122284",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous pouvez citer une réplique de « Legally Blonde ». N’importe laquelle !"
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122285",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous avez déjà vu une aurore boréale."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122286",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si, pendant votre jeunesse, vous avez eu un gros béguin pour un personnage de dessin animé.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122290",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous vous êtes déjà plaints d’une compagnie aérienne sur les réseaux sociaux en la mentionnant."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122292",
+   "isInRoomOnly": true,
+   "starterContent": true,
+   "task": "Levez autant de doigts que le nombre d’heures pendant lesquelles vous devriez rester coincé dans un ascenseur avant de créer un « coin pipi ».",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122294",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous avez déjà envoyé du courrier de fan à une célébrité."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122295",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous tenez un journal intime."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122300",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous gardez la photo de quelqu’un dans votre portefeuille."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122316",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous avez déjà touché un tableau dans un musée."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122317",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous commencez à décorer pour Halloween dès septembre."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122318",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous avez déjà allumé vous-même un feu d’artifice."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122319",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si votre photo est accrochée au mur d’un restaurant."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122321",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si votre routine de soins du soir dure plus de 30 minutes."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122322",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si l’idée de passer toute une nuit dans un cimetière vous terrifie."
+  },
+  {
+   "appearance": "LATE",
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "122323",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous êtes abonnés à National Geographic."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122324",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous adorez faire la conversation."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122325",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si les voitures de sport ne vous impressionnent pas vraiment."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122363",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous croyez en la réincarnation.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122364",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous avez déjà sérieusement envisagé de rejoindre un clergé, quel qu’il soit."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122366",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous pensez faire la majorité des tâches ménagères chez vous.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122367",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main s’il y a une célébrité à qui on vous a déjà dit que vous ressembliez."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122368",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si quelqu’un vous a déjà accueilli à l’aéroport avec une pancarte portant votre nom."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122384",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous êtes déjà apparus dans un micro-trottoir publié sur les réseaux sociaux."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122386",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous pouvez citer le nom de toutes les Teenage Mutant Ninja Turtles."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122395",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous êtes déjà montés dans un dirigeable ou une montgolfière."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122396",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous pensez avoir un faux rire qui pourrait vraiment passer pour un vrai."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122398",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous possédez un vêtement de créateur."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122419",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous détestez retourner dans votre ville natale."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122424",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous avez déjà touché une vache vivante."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122425",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous connaissez au moins un tour de cartes."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122427",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous avez déjà disséqué quelque chose.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122429",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous vous considérez comme « un peu un baller ».",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122430",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous avez déjà participé à un concours de talents."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122431",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous avez déjà grimpé jusqu’en haut d’un mur d’escalade."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "122468",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous êtes déjà montés dans un Waymo."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122469",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous avez déjà travaillé dans une cuisine. (OUI CHEF !)"
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122472",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vos cheveux sont actuellement de leur couleur naturelle."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122474",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous avez déjà eu envie de voler la jolie râpe à parmesan d’un restaurant."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122475",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous vous êtes déjà fait voler quelque chose par un pickpocket."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122476",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous pensez pouvoir manger deux sandwichs au thon tout de suite."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122477",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si ça ne vous dérange pas de porter des chaussures dans la maison."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122478",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous êtes montés sur un bateau au cours de l’année écoulée."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122479",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous avez touché un marteau au cours du mois dernier."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122481",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous adorez grave la cuisine thaïlandaise !"
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122482",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez la main si vous pensez pouvoir tenir plus de 10 secondes sur un cheval de rodéo."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122515",
+   "isInRoomOnly": false,
+   "task": "Levez la main si vous pensez être actuellement dans la meilleure forme physique de votre vie."
+  }
+ ]
+}

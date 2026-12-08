@@ -1,0 +1,1387 @@
+{
+ "content": [
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji d'objet.",
+   "id": "120908",
+   "task": "Un emoji de quelque chose qui ne devrait PAS finir dans votre bouche."
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "FLAGS",
+   "fakerHint": "Sélectionne un emoji de drapeau.",
+   "id": "120910",
+   "task": "Quelque chose qui peut lancer une conversation politique bien tendue.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "FOOD-DRINK",
+   "fakerHint": "Sélectionne un emoji de nourriture.",
+   "id": "120911",
+   "task": "Un emoji de quelque chose qui est meilleur bien mouillé.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji de quelque chose de joli.",
+   "id": "121015",
+   "task": "Un emoji de ce que votre caca sentirait dans un monde parfait.",
+   "x": false
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "ANIMALS-NATURE",
+   "fakerHint": "Sélectionne un emoji d'une personne ou d'un animal.",
+   "id": "121024",
+   "task": "L’animal par lequel ce serait le plus drôle de se faire dévorer.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji cool.",
+   "id": "121025",
+   "task": "Parmi tous les emojis disponibles, lequel ferait le parfait tatouage en bas du dos ?",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji d'un objet.",
+   "id": "121054",
+   "task": "Quelque chose sur lequel ce serait tellement satisfaisant de s’asseoir.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "ANIMALS-NATURE",
+   "fakerHint": "Sélectionne un emoji d'un animal.",
+   "id": "121055",
+   "task": "Choisissez l’animal que vous aimeriez envoyer d’un coup de pied vers le soleil.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji d'une personne ou un smiley.",
+   "id": "121056",
+   "task": "Votre tête quand, au troisième rendez-vous, l’autre personne ramène son perroquet au bar.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne n'importe quel emoji.",
+   "id": "121060",
+   "task": "Choisissez un emoji que vous n’enverriez JAMAIS à vos parents.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji d'une personne ou un smiley.",
+   "id": "121061",
+   "task": "La tête que vous espérez faire au moment de mourir.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "ANIMALS-NATURE",
+   "fakerHint": "Sélectionne un emoji d'un animal.",
+   "id": "121064",
+   "task": "Un animal exotique qui, selon vous, pourrait servir de garniture sur une pizza.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "FOOD-DRINK",
+   "fakerHint": "Sélectionne un emoji de nourriture.",
+   "id": "121065",
+   "task": "Un aliment que vous mangez tellement souvent qu’il pourrait vous causer des problèmes de santé à long terme.",
+   "x": false
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "TRAVEL-PLACES",
+   "fakerHint": "Sélectionne un emoji représentant un moyen de transport ou un véhicule.",
+   "id": "121066",
+   "task": "Oups ! Vous allez vous faire écraser ! Par quel véhicule voudriez-vous vous faire aplatir ?",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji d'un objet.",
+   "id": "121067",
+   "task": "Quelque chose que vous espérez voir devenir une monnaie d’échange après l’apocalypse.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji que vous trouvez mignon.",
+   "id": "121069",
+   "task": "Une image que vous voudriez faire graver sur votre pierre tombale.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "FOOD-DRINK",
+   "fakerHint": "Sélectionne un emoji de nourriture.",
+   "id": "121071",
+   "task": "Un aliment qui présente un GROS risque d’étouffement."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji de vêtement",
+   "id": "121072",
+   "task": "Une tenue que vous pourriez TRÈS FACILEMENT transformer en costume sexy pour Halloween.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "ANIMALS-NATURE",
+   "fakerHint": "Sélectionne un emoji d'un animal.",
+   "id": "121073",
+   "task": "Le monde se porterait mieux si cet animal disparaissait.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "FOOD-DRINK",
+   "fakerHint": "Sélectionne un emoji de nourriture ou de boisson.",
+   "id": "121074",
+   "task": "Choisissez l’aliment que vous empoisonneriez pour tuer votre pire ennemi.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Pick a smiley or people emoji.",
+   "id": "121075",
+   "task": "Votre tête quand la playlist de votre partenaire pour faire l’amour n’est composée que de musique de Patrick Sébastien.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji d'un objet.",
+   "id": "121077",
+   "task": "Un objet qu’on pourrait trouver dans l’appartement d’un tueur en série.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji d'une personne ou un smiley.",
+   "id": "121078",
+   "task": "Choisissez l’emoji que vous pourriez battre à la bagarre."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji d'une personne ou un smiley.",
+   "id": "121079",
+   "task": "Un emoji représentant quelqu’un qui a appelé son enfant « Madyssonne »."
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji d'une personne ou un smiley.",
+   "id": "121080",
+   "task": "Choisissez l’emoji qui, vous en êtes presque sûrs, vend des organes au marché noir.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji de vêtement.",
+   "id": "121082",
+   "task": "Le vêtement audacieux que vous porteriez à l’enterrement de votre pire ennemi.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji d'expression",
+   "id": "121083",
+   "task": "Votre tête quand Tonton Michel vous dit que le changement climatique est un complot des Illuminati.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "FLAGS",
+   "fakerHint": "Sélectionne un emoji de drapeau.",
+   "id": "121084",
+   "task": "Le drapeau du pays où vous fuiriez si vous deviez prendre la fuite.",
+   "x": false
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji d'une personne ou un smiley.",
+   "id": "121085",
+   "task": "Un emoji qui n’a aucun ami proche à qui parler.",
+   "x": false
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji d'une personne ou un smiley.",
+   "id": "121086",
+   "task": "Un emoji qui cache à quel point il est profondément déprimé.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "FOOD-DRINK",
+   "fakerHint": "Sélectionne un emoji de nourriture.",
+   "id": "121087",
+   "task": "Un emoji qui, vous en êtes sûrs à 100 %, vous donnerait la diarrhée.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "ACTIVITIES",
+   "fakerHint": "Sélectionne un emoji d'activité.",
+   "id": "121088",
+   "task": "Une activité de premier rendez-vous qui ne vous tenterait VRAIMENT PAS.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji qui exprime une émotion.",
+   "id": "121090",
+   "task": "Un emoji qui résume votre pire rupture.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "FOOD-DRINK",
+   "fakerHint": "Sélectionne un emoji représentant une boisson ou un loisir.",
+   "id": "121094",
+   "task": "Quelque chose que vous aimez même si c’est mauvais pour vous.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji représentant un objet ou un véhicule.",
+   "id": "121095",
+   "task": "Un objet qui montre que vous appartenez à la classe moyenne.",
+   "x": false
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "ANIMALS-NATURE",
+   "fakerHint": "Sélectionne un emoji représentant un animal ou un objet.",
+   "id": "121096",
+   "task": "Choisissez l’animal ou l’objet en lequel vous aimeriez vous réincarner.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne n'importe quel emoji représentant un objet ou un animal.",
+   "id": "121097",
+   "task": "Un cadeau qui dit : « J’ai renoncé à cette relation. »",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un smiley.",
+   "id": "121098",
+   "task": "Une expression que vous accepteriez d’avoir figée sur le visage pour le restant de vos jours.",
+   "x": false
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne n'importe quel emoji représentant un visage.",
+   "id": "121099",
+   "task": "Votre tête quand quelqu’un vous dit : « Assieds-toi, j’ai envie de te lire de la poésie. »",
+   "x": false
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji d'une personne ou un smiley.",
+   "id": "121100",
+   "task": "Choisissez un emoji qui dégage une grosse énergie de « loser ».",
+   "x": false
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji représentant un objet ou un animal.",
+   "id": "121101",
+   "task": "La meilleure chose à laisser devant la porte de votre ex.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Choose any emoji expression.",
+   "id": "121103",
+   "task": "Votre tête quand la personne avec qui vous avez rendez-vous commence à vous expliquer en détail les films de Quentin Tarantino.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "countrySpecific": true,
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji de visage ou de personne.",
+   "id": "121104",
+   "task": "Votre tête quand votre nouveau partenaire romantique vous demande de lui prêter 3 000 €.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "TRAVEL-PLACES",
+   "fakerHint": "Pick a building or location emoji.",
+   "id": "121105",
+   "task": "Un mauvais endroit où retrouver quelqu’un rencontré en ligne.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Pick an object or animal emoji.",
+   "id": "121106",
+   "task": "Quelle serait la pire chose à percuter en voiture ?",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "ANIMALS-NATURE",
+   "fakerHint": "Pick an animal emoji.",
+   "id": "121107",
+   "task": "Quel animal ferait un Muppet sexy ? Oui, encore plus sexy que Miss Piggy.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji d'un objet.",
+   "id": "121108",
+   "task": "Qu’est-ce qui serait horrible à trouver dans le bac à sable d’une aire de jeux ?",
+   "x": false
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "PEOPLE-BODY",
+   "fakerHint": "Sélectionne un emoji de partie du corps.",
+   "id": "121109",
+   "task": "Une partie de votre corps qui gagnerait à devenir robotique.",
+   "x": false
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "ANIMALS-NATURE",
+   "fakerHint": "Sélectionne un emoji d'un animal.",
+   "id": "121110",
+   "task": "Place à la mode ! Quel animal va finir transformé en manteau ?",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "PEOPLE-BODY",
+   "fakerHint": "Sélectionne un emoji de véhicule ou de personne.",
+   "id": "121111",
+   "task": "Montrez-nous l’emoji le plus macho que vous puissiez trouver.",
+   "x": false
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "FLAGS",
+   "fakerHint": "Sélectionne un emoji de drapeau.",
+   "id": "121112",
+   "task": "Choisissez le drapeau du pays dont vous trouvez l’accent le plus sexy.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "ACTIVITIES",
+   "fakerHint": "Choisissez un emoji de sport ou de loisir.",
+   "id": "121113",
+   "task": "Choisissez un sport qui vous ferait saigner abondamment si vous le pratiquiez là, tout de suite.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "SYMBOLS",
+   "fakerHint": "Sélectionne un emoji de symbole ou de forme..",
+   "id": "121114",
+   "task": "Le symbole d’une nouvelle religion qui éveillerait votre intérêt spirituel.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji d'une personne ou un smiley.",
+   "id": "121115",
+   "task": "Un emoji qui symbolise le côté le plus agaçant de votre personnalité.",
+   "x": false
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji d'objet ou de personne.",
+   "id": "121116",
+   "task": "Quelque chose qui mettrait les gens mal à l’aise s’ils le trouvaient dans votre coffre.",
+   "x": false
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "FOOD-DRINK",
+   "fakerHint": "Choisissez n'importe quel emoji d'objet ou de nourriture.",
+   "id": "121117",
+   "task": "La personne dans la voiture à côté de vous au feu rouge est canon. Qu’est-ce que vous lancez sur sa voiture pour attirer son attention ?",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji d'objet.",
+   "id": "121119",
+   "task": "Vous devez trahir César, mais vous n’avez plus de couteaux ! Choisissez le meilleur objet de remplacement pour le tuer.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "ACTIVITIES",
+   "fakerHint": "Sélectionne un emoji de sport ou d'athlète.",
+   "id": "121120",
+   "starterContent": false,
+   "task": "Un sport que Beethoven (le chien) mourrait en essayant de pratiquer.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "SYMBOLS",
+   "fakerHint": "Sélectionne un emoji de symbole.",
+   "id": "121122",
+   "task": "Un symbole que vous graveriez sur la pierre tombale de votre ennemi.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji d'un objet.",
+   "id": "121179",
+   "task": "Quelque chose qui pourrait gâcher une réunion de famille.",
+   "x": false
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji d'objet.",
+   "id": "121180",
+   "task": "Quelque chose que vous seriez vraiment alarmés de trouver devant chez vous.",
+   "x": false
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji de nourriture, de boisson ou d'objet.",
+   "id": "121182",
+   "task": "Quelque chose qu’on trouverait dans l’appartement d’un mec célibataire et hétéro.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji d'animal, de nature ou d'objet.",
+   "id": "121183",
+   "task": "Quelque chose qui devrait être illégal d’offrir en cadeau.",
+   "x": false
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji de visage.",
+   "id": "121314",
+   "starterContent": true,
+   "task": "L’emoji que vous enverriez pour dire : « Si tu traverses une mauvaise passe, je suis là pour toi. »"
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji  de visage, de personne, d'aliment ou d'objet.",
+   "id": "121315",
+   "starterContent": true,
+   "task": "Un emoji que vous associez fortement à votre film préféré."
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "ACTIVITIES",
+   "fakerHint": "Sélectionne un emoji d'activité.",
+   "id": "121343",
+   "starterContent": true,
+   "task": "Choisissez le sport que vous trouvez le plus sexy.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji d'objet.",
+   "id": "121344",
+   "starterContent": true,
+   "task": "Choisissez l’objet ménager avec lequel vous vous défendriez lors d’une intrusion chez vous.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji de vêtement",
+   "id": "121345",
+   "starterContent": true,
+   "task": "Un vêtement qui serait inhabituel de porter à un premier rendez-vous."
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "ACTIVITIES",
+   "fakerHint": "Choisissez un emoji de jeu ou d'activité.",
+   "id": "121346",
+   "starterContent": true,
+   "task": "Choisissez un jeu ou une activité où vous êtes sûrs de NE PAS vous blesser."
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji de visage.",
+   "id": "121347",
+   "starterContent": true,
+   "task": "Un emoji que vous pourriez utiliser dans un message à l’un de vos grands-parents."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "PEOPLE-BODY",
+   "fakerHint": "Sélectionne un emoji d'une personne.",
+   "id": "121348",
+   "starterContent": true,
+   "task": "Un emoji que vous pourriez réellement montrer au coiffeur en disant : « Faites-moi ça ! »"
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "PEOPLE-BODY",
+   "fakerHint": "Sélectionne un emoji de personne.",
+   "id": "121387",
+   "starterContent": true,
+   "task": "Vous êtes en prison et vous avez droit à un seul appel. Quel emoji appelleriez-vous à la rescousse ?",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji de visage.",
+   "id": "121390",
+   "starterContent": true,
+   "task": "Un emoji que vous ne voudriez PAS recevoir après avoir envoyé un message osé.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "PEOPLE-BODY",
+   "fakerHint": "Sélectionne un emoji de main.",
+   "id": "121391",
+   "starterContent": true,
+   "task": "Un geste que vous pourriez faire en donnant des indications compliquées."
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji d'objet.",
+   "id": "121392",
+   "starterContent": true,
+   "task": "Choisissez un objet que vous utilisez tous les jours."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji d'objet.",
+   "id": "121393",
+   "starterContent": true,
+   "task": "Un objet que vous seriez à l’aise d’offrir à votre patron."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "FOOD-DRINK",
+   "fakerHint": "Sélectionne un emoji de nourriture.",
+   "id": "121399",
+   "starterContent": true,
+   "task": "Quelque chose que vous ne mangerez JAMAIS dans un buffet à volonté."
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji de visage.",
+   "id": "121400",
+   "starterContent": true,
+   "task": "La tête que vous feriez si un chef de teppanyaki vous lançait une crevette."
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "SYMBOLS",
+   "fakerHint": "Sélectionne un emoji de symbole.",
+   "id": "121402",
+   "starterContent": true,
+   "task": "Un symbole que vous accepteriez de vous faire tatouer quelque part sur le corps.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji d'objet.",
+   "id": "121409",
+   "starterContent": true,
+   "task": "Un objet qui pourrait être utile pendant une chasse aux fantômes."
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "FOOD-DRINK",
+   "fakerHint": "Sélectionne un emoji de nourriture.",
+   "id": "121410",
+   "starterContent": true,
+   "task": "Un aliment qui serait difficile à manger dans des montagnes russes."
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji de visage.",
+   "id": "121412",
+   "starterContent": true,
+   "task": "Un visage qui semble dire : « C’est l’heure de faire la fête ! »"
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji de visage.",
+   "id": "121419",
+   "starterContent": true,
+   "task": "L’expression que vous détesteriez voir sur le visage de la mariée pendant qu’elle avance vers l’autel.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "PEOPLE-BODY",
+   "fakerHint": "Sélectionne un emoji d'une personne.",
+   "id": "121421",
+   "starterContent": true,
+   "task": "Un emoji représentant quelqu’un que vous seriez choqués de voir débarquer à l’improviste devant votre porte."
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji d'un objet.",
+   "id": "121423",
+   "starterContent": true,
+   "task": "Un emoji de quelque chose qui pourrait vous réveiller le matin."
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji d'objet.",
+   "id": "121425",
+   "starterContent": true,
+   "task": "Choisissez un objet que vous pourriez facilement manipuler avec les dents."
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "TRAVEL-PLACES",
+   "fakerHint": "Sélectionne un emoji de monument ou de lieu.",
+   "id": "121427",
+   "starterContent": true,
+   "task": "Quelque chose que vous paieriez plus cher pour voir depuis la fenêtre de votre chambre d’hôtel."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "FOOD-DRINK",
+   "fakerHint": "Sélectionne un emoji de nourriture.",
+   "id": "121429",
+   "starterContent": true,
+   "task": "Le pire aliment à recevoir en pleine figure pendant une bataille de nourriture."
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "FOOD-DRINK",
+   "fakerHint": "Sélectionne un aliment.",
+   "id": "121431",
+   "starterContent": true,
+   "task": "Quelque chose que vous avez mangé au petit-déjeuner cette semaine."
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji de célébration ou d'objet.",
+   "id": "121432",
+   "starterContent": true,
+   "task": "Choisissez un objet avec lequel vous pourriez faire de la belle musique."
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji de visage.",
+   "id": "121433",
+   "starterContent": true,
+   "task": "Une tête que vous détesteriez voir sur le visage de votre dentiste pendant qu’il vous soigne."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji d'objet.",
+   "id": "121437",
+   "starterContent": true,
+   "task": "Quelque chose que vous voudriez avoir si vous étiez coincés sur une île déserte."
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "ANIMALS-NATURE",
+   "fakerHint": "Sélectionne un emoji d'animal ou de nature.",
+   "id": "121438",
+   "starterContent": true,
+   "task": "Si vous étiez des sorcières, choisissez la créature que vous aimeriez avoir comme familier ou compagnon."
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji de visage.",
+   "id": "121439",
+   "starterContent": true,
+   "task": "Une tête que vous feriez dans une maison hantée."
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "ACTIVITIES",
+   "fakerHint": "Choisissez un emoji de sport ou d'activité.",
+   "id": "121440",
+   "starterContent": true,
+   "task": "Un emoji représentant un club ou une équipe qui comptait beaucoup pour vous au lycée."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji de visage.",
+   "id": "121441",
+   "starterContent": true,
+   "task": "La tête que vous feriez si le gorille du zoo vous faisait signe d’entrer dans son enclos."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "ACTIVITIES",
+   "fakerHint": "Sélectionne un emoji d'activité.",
+   "id": "121443",
+   "starterContent": true,
+   "task": "Un événement pour lequel vous paieriez une somme assez importante pour y assister."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "ANIMALS-NATURE",
+   "fakerHint": "Sélectionne un emoji de nature.",
+   "id": "121445",
+   "starterContent": true,
+   "task": "Quelque chose que vous pensez pouvoir voir depuis la fenêtre la plus proche."
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "ACTIVITIES",
+   "fakerHint": "Sélectionne un emoji d'activité.",
+   "id": "121446",
+   "starterContent": true,
+   "task": "Un sport ou une activité où vous vous blesseriez probablement."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "FLAGS",
+   "fakerHint": "Sélectionne un emoji de drapeau.",
+   "id": "121448",
+   "starterContent": true,
+   "task": "Le drapeau d’un pays dont vous pouvez citer au moins deux villes."
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "FLAGS",
+   "fakerHint": "Sélectionne un emoji de drapeau.",
+   "id": "121449",
+   "starterContent": true,
+   "task": "Le drapeau d’un pays d’où vient quelqu’un que vous connaissez."
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "FLAGS",
+   "fakerHint": "Sélectionne un emoji de drapeau.",
+   "id": "121450",
+   "starterContent": true,
+   "task": "Un drapeau dont vous trouvez le design cool."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "FLAGS",
+   "fakerHint": "Sélectionne un emoji de drapeau.",
+   "id": "121451",
+   "starterContent": true,
+   "task": "Le drapeau d’un pays dont vous pouvez épeler le nom… là, tout de suite !"
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "FOOD-DRINK",
+   "fakerHint": "Sélectionne un emoji de nourriture.",
+   "id": "121453",
+   "starterContent": true,
+   "task": "Quelque chose qui est souvent un ingrédient essentiel en cuisine."
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "FOOD-DRINK",
+   "fakerHint": "Sélectionne un emoji de nourriture.",
+   "id": "121455",
+   "starterContent": true,
+   "task": "Un aliment que vous aimeriez avoir dans votre dernier repas.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji d'un objet.",
+   "id": "121456",
+   "starterContent": true,
+   "task": "Quelque chose que vous vous assurez toujours d’emporter en voyage."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji d'objet.",
+   "id": "121457",
+   "starterContent": true,
+   "task": "Un truc amusant qu’un enfant pourrait apporter à l’école pour le montrer à toute la classe."
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji d'un objet.",
+   "id": "121458",
+   "starterContent": true,
+   "task": "Quelque chose avec lequel vous travaillez au quotidien."
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji d'objet.",
+   "id": "121461",
+   "starterContent": true,
+   "task": "Un emoji que vous associez au BUSINESS."
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji d'objet.",
+   "id": "121462",
+   "starterContent": true,
+   "task": "Quelque chose qui, si vous le possédiez, vous ferait vous sentir riche."
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "ACTIVITIES",
+   "fakerHint": "Sélectionne un emoji d'activité.",
+   "id": "121463",
+   "starterContent": true,
+   "task": "Un emoji qui représente quelque chose que vous aimez faire le soir."
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "PEOPLE-BODY",
+   "fakerHint": "Sélectionne un emoji d'une personne.",
+   "id": "121465",
+   "starterContent": true,
+   "task": "Quelque chose ou quelqu’un que vous voyez souvent sur les applis de rencontre.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "PEOPLE-BODY",
+   "fakerHint": "Sélectionne un emoji de visage.",
+   "id": "121467",
+   "starterContent": true,
+   "task": "Votre tête après avoir vu le futur !"
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "PEOPLE-BODY",
+   "fakerHint": "Sélectionne un emoji de métier.",
+   "id": "121468",
+   "starterContent": true,
+   "task": "Un emoji représentant un métier que vous respectez."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "countrySpecific": true,
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji de visage.",
+   "id": "121469",
+   "starterContent": true,
+   "task": "L’émotion que vous ressentez lorsque vous êtes bloqués à la préfecture."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji de visage.",
+   "id": "121471",
+   "starterContent": true,
+   "task": "Votre tête quand vos complices braqueurs disent : « On a de la visite ! »"
+  },
+  {
+   "appearance": "EARLY",
+   "countrySpecific": true,
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji de visage.",
+   "id": "121472",
+   "starterContent": true,
+   "task": "Une tête que vous feriez devant le proviseur de votre lycée."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "SYMBOLS",
+   "fakerHint": "Sélectionne un emoji de symbole.",
+   "id": "121473",
+   "starterContent": true,
+   "task": "Un emoji qui, selon vous, représente l’idée de « oups ! »"
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "SYMBOLS",
+   "fakerHint": "Sélectionne un emoji de symbole ou de panneau.",
+   "id": "121474",
+   "starterContent": true,
+   "task": "Un symbole ou panneau qui vous semble déroutant au premier coup d’œil."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "TRAVEL-PLACES",
+   "fakerHint": "Sélectionne un emoji de moyen de transport.",
+   "id": "121475",
+   "starterContent": true,
+   "task": "Choisissez votre moyen de transport préféré quand vous partez en vacances."
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "TRAVEL-PLACES",
+   "fakerHint": "Sélectionne un emoji de bâtiment ou de moyen de transport.",
+   "id": "121476",
+   "starterContent": true,
+   "task": "Un endroit où il pourrait être facile de faire une petite sieste."
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "TRAVEL-PLACES",
+   "fakerHint": "Sélectionne un emoji de lieu.",
+   "id": "121477",
+   "starterContent": true,
+   "task": "Quelque chose qui représente, SELON vous, les vacances parfaites."
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "TRAVEL-PLACES",
+   "fakerHint": "Sélectionne un emoji d'un lieu.",
+   "id": "121478",
+   "starterContent": true,
+   "task": "Quelque chose que les extraterrestres détruisent TOUJOURS dans les films."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "TRAVEL-PLACES",
+   "fakerHint": "Sélectionne un emoji de moyen de transport.",
+   "id": "121479",
+   "starterContent": true,
+   "task": "Choisissez votre premier véhicule idéal."
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "TRAVEL-PLACES",
+   "fakerHint": "Sélectionne un emoji de moyen de transport.",
+   "id": "121480",
+   "starterContent": true,
+   "task": "Un véhicule inhabituel que vous pourriez proooobablement conduire en cas de besoin."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "TRAVEL-PLACES",
+   "fakerHint": "Sélectionne un emoji de moyen de transport.",
+   "id": "121481",
+   "starterContent": true,
+   "task": "Quelque chose qui va parfois beeeeeaucoup trop vite."
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji de visage.",
+   "id": "121483",
+   "starterContent": true,
+   "task": "Ce que vous ressentez quand on vous interrompt… et que c’est votre CRUSH !",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji de visage.",
+   "id": "121484",
+   "starterContent": true,
+   "task": "Votre tête après votre 8e jour de travail d’affilée."
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "TRAVEL-PLACES",
+   "fakerHint": "Sélectionne un emoji de bâtiment.",
+   "id": "121485",
+   "starterContent": true,
+   "task": "C’est Godzilla ! Vite, choisissez le bâtiment que vous sauveriez de la destruction."
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji d'objet.",
+   "id": "121486",
+   "starterContent": true,
+   "task": "Quelque chose que vous trouveriez satisfaisant de voir écrasé dans une presse hydraulique."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Pick an object or animal emoji.",
+   "id": "121487",
+   "starterContent": true,
+   "task": "Choisissez un emoji qui représente l’une de vos peurs les plus profondes."
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "PEOPLE-BODY",
+   "fakerHint": "Sélectionne un emoji de métier.",
+   "id": "121489",
+   "starterContent": true,
+   "task": "Choisissez un emoji pour le métier que vos parents aimeraient que vous fassiez."
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "PEOPLE-BODY",
+   "fakerHint": "Sélectionne un emoji de geste.",
+   "id": "121490",
+   "starterContent": true,
+   "task": "Un geste que vous feriez pour encourager un ami qui prononce un discours."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "PEOPLE-BODY",
+   "fakerHint": "Sélectionne un emoji d'une personne.",
+   "id": "121492",
+   "starterContent": true,
+   "task": "Un emoji représentant quelqu’un ou quelque chose qui ferait un bon méchant de film d’horreur."
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "ACTIVITIES",
+   "fakerHint": "Sélectionne un emoji de sport ou d'activité.",
+   "id": "121494",
+   "starterContent": true,
+   "task": "Un sport ou une activité qu’il serait particulièrement dangereux de pratiquer nu.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji de visage.",
+   "id": "121495",
+   "starterContent": true,
+   "task": "La tête que vous feriez si vous perdiez l’Oscar, mais que la caméra était toujours braquée sur vous."
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji de visage.",
+   "id": "121498",
+   "starterContent": true,
+   "task": "La tête que vous feriez si un ex vous envoyait soudain : « …salut. »",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji de visage.",
+   "id": "121499",
+   "starterContent": true,
+   "task": "La tête que vous feriez si on vous faisait la surprise de vous offrir une croisière de deux semaines."
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji de visage.",
+   "id": "121501",
+   "starterContent": true,
+   "task": "Une tête qu’on voit souvent sur la photo prise dans les montagnes russes."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "ACTIVITIES",
+   "fakerHint": "Sélectionne une activité de groupe.",
+   "id": "121502",
+   "starterContent": true,
+   "task": "Une activité qu’un enterrement de vie de jeune fille a de bonnes chances d’inclure.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji d'objet.",
+   "id": "121540",
+   "starterContent": true,
+   "task": "Un objet que vous savez pouvoir détruire à mains nues."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji de visage.",
+   "id": "121541",
+   "starterContent": true,
+   "task": "Une tête que vous feriez à votre rival juste avant le départ d’une course."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "PEOPLE-BODY",
+   "fakerHint": "Sélectionne un emoji de vêtement",
+   "id": "121542",
+   "starterContent": true,
+   "task": "Un vêtement que vous pourriez porter à un mariage plus ou moins chic."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji de visage.",
+   "id": "121543",
+   "starterContent": true,
+   "task": "La tête que vous enverriez pour annoncer à quelqu’un qu’il n’a pas obtenu le poste."
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "SYMBOLS",
+   "fakerHint": "Pick a symbol.",
+   "id": "121544",
+   "starterContent": true,
+   "task": "Un symbole que vous pourriez utiliser pour représenter l’Artiste autrefois connu sous le nom de « vous »."
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "FLAGS",
+   "fakerHint": "Sélectionne un emoji de drapeau.",
+   "id": "121545",
+   "starterContent": true,
+   "task": "Le drapeau d’un pays connu pour son vin.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji d'objet.",
+   "id": "121547",
+   "starterContent": true,
+   "task": "Un objet que vous pourriez voir dans une location de vacances."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji de visage.",
+   "id": "121548",
+   "starterContent": true,
+   "task": "L’emoji que vous utiliseriez pour décliner l’invitation au mariage de votre ex.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "ANIMALS-NATURE",
+   "fakerHint": "Sélectionne un emoji d'un animal.",
+   "id": "121549",
+   "starterContent": true,
+   "task": "Un animal dont la morsure ne vous inquiéterait pas."
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji d'objet.",
+   "id": "121551",
+   "starterContent": true,
+   "task": "Un objet que vous pourriez utiliser pour monter un meuble."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji de visage.",
+   "id": "121552",
+   "starterContent": true,
+   "task": "La tête que vous feriez après avoir fait un strike au bowling."
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji d'objet.",
+   "id": "121555",
+   "starterContent": true,
+   "task": "Un emoji qui représente votre dernier film ou votre dernière série."
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji d'objet.",
+   "id": "121556",
+   "starterContent": true,
+   "task": "Un objet qui vous rappelle votre enfance."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "PEOPLE-BODY",
+   "fakerHint": "Sélectionne un emoji de métier.",
+   "id": "121558",
+   "starterContent": true,
+   "task": "Un métier que, selon vous, les robots ne remplaceront jamais."
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji de visage.",
+   "id": "121559",
+   "starterContent": true,
+   "task": "La tête que vous faites généralement quand les gens vous disent quel métier ils font."
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "FLAGS",
+   "fakerHint": "Sélectionne un emoji de drapeau.",
+   "id": "121611",
+   "starterContent": true,
+   "task": "Le drapeau d’un pays qui a accueilli les Jeux olympiques."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "TRAVEL-PLACES",
+   "fakerHint": "Sélectionne un emoji d'un lieu.",
+   "id": "121612",
+   "starterContent": true,
+   "task": "Un endroit où une école primaire pourrait emmener ses élèves en sortie scolaire."
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji d'objet.",
+   "id": "121613",
+   "starterContent": true,
+   "task": "Un objet dont la perte serait vraiment très grave."
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji de visage.",
+   "id": "121614",
+   "starterContent": true,
+   "task": "La tête que vous faites quand vous apprenez que les extraterrestres existent à 100 % ET qu’ils sont actuellement sur Terre."
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "FLAGS",
+   "fakerHint": "Sélectionne un emoji de drapeau.",
+   "id": "121615",
+   "starterContent": true,
+   "task": "Le drapeau d’un pays qui possède un monument ou une attraction touristique emblématique."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "PEOPLE-BODY",
+   "fakerHint": "Sélectionne un emoji de métier.",
+   "id": "121618",
+   "starterContent": true,
+   "task": "Une personne dont le métier serait utile dans un bunker après l’apocalypse."
+  },
+  {
+   "appearance": "EARLY",
+   "emojiCategory": "TRAVEL-PLACES",
+   "fakerHint": "Sélectionne un emoji de bâtiment.",
+   "id": "121619",
+   "starterContent": true,
+   "task": "Choisissez un endroit où votre chute ferait les infos."
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji d'objet.",
+   "id": "121621",
+   "starterContent": true,
+   "task": "Un objet avec lequel vous pourriez faire énormément de bruit."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji représentant un objet ou un animal.",
+   "id": "121623",
+   "starterContent": true,
+   "task": "Quelque chose qu’on n’a pas le droit d’emporter dans un avion."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji d'objet ou de symbole.",
+   "id": "121624",
+   "starterContent": true,
+   "task": "Choisissez un emoji qu’on pourrait voir dans une présentation très importante."
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "FLAGS",
+   "fakerHint": "Sélectionne un emoji de drapeau.",
+   "id": "121625",
+   "starterContent": true,
+   "task": "Choisissez le drapeau d’un pays dont vous pouvez donner la capitale."
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "SYMBOLS",
+   "fakerHint": "Sélectionne un emoji de symbole.",
+   "id": "121627",
+   "starterContent": true,
+   "task": "Un symbole qu’on pourrait voir dans une salle de classe d’école primaire."
+  },
+  {
+   "appearance": "LATE",
+   "emojiCategory": "OBJECTS",
+   "fakerHint": "Sélectionne un emoji de forme ronde.",
+   "id": "122236",
+   "starterContent": true,
+   "task": "Un emoji autre que la pêche que vous pouvez utiliser pour représenter des fesses.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "Sélectionne un emoji de visage.",
+   "id": "122240",
+   "starterContent": true,
+   "task": "La tête que vous faites quand quelqu’un vous klaxonne."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "SMILEYS-EMOTION",
+   "fakerHint": "",
+   "id": "122246",
+   "starterContent": true,
+   "task": "Un emoji qui dit : « J’ai de la pizza et je ne partagerai PAS. »"
+  },
+  {
+   "appearance": "MID-ROUND",
+   "emojiCategory": "ANIMALS-NATURE",
+   "fakerHint": "Pick any animal emoji.",
+   "id": "122311",
+   "starterContent": true,
+   "task": "L’animal par lequel vous voudriez vous faire mordre pour obtenir ses pouvoirs."
+  }
+ ]
+}

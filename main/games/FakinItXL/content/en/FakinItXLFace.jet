@@ -1,0 +1,1017 @@
+{
+ "content": [
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121639",
+   "task": "Make the face you’d have while helping your parents set up their computer."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121642",
+   "task": "Make the face you’d have if you found out that God is a woman.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121644",
+   "task": "Make the face you’d have if you won the lottery."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121645",
+   "task": "Make the face you’d have if you farted during a job interview.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121646",
+   "task": "Make the face you’d have while doing an epic guitar solo."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121647",
+   "task": "Make the face you’d have while playing a ukulele."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "121648",
+   "task": "Make the face you’d have in the middle of Mardi Gras.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121649",
+   "task": "Make the face you’d have if you were the Faker."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121651",
+   "task": "Make a face you’d have if your childhood enemy apologized to you."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121654",
+   "task": "Make the face you’d have if you suddenly heard some smooth jazz."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "121655",
+   "task": "Make the face you’d have if your job relocated you to Cleveland."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121656",
+   "task": "Make the face you’d have if you solved a murder case.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121657",
+   "task": "Make the face you’d have at your high school reunion.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "countrySpecific": false,
+   "fakerHint": "",
+   "id": "121658",
+   "task": "Make the face you’d make if you watched Frosty the Snowman melt.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121659",
+   "task": "Make the face you’d make if your credit card was declined during a date.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121661",
+   "task": "Make the face you’d make if you won a year’s supply of tuna fish."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121662",
+   "task": "Make the face you’d make if you took a bubble bath."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121663",
+   "task": "Make the face you’d make during really bad traffic."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121665",
+   "task": "Make the face you’d make if you were a lazy dog."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121667",
+   "task": "Make the face you typically have Friday night."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121668",
+   "task": "Make the face you typically have when you’re sick."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121669",
+   "task": "Make the face you make when your cell phone has no service."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121670",
+   "task": "Make the face you’d make if you woke up in a deserted hospital."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121671",
+   "task": "Make the face you make when caught in a lie."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121672",
+   "task": "Make the face you make when your ragtag bunch of misfits beat the rich kids in a game of softball, and save the roller rink."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121673",
+   "task": "Make your \"holding in a fart\" face."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121674",
+   "task": "Make the face you’d have while in the front row of an improv show."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121675",
+   "task": "Make your “holding a friend’s baby” face."
+  },
+  {
+   "appearance": "LATE",
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "121677",
+   "task": "Make the face you’d have at a NASCAR race."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121679",
+   "task": "Make the face you make when you spot someone you don’t want to talk to."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121680",
+   "task": "Make your “relaxing on the beach” face."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121681",
+   "task": "Make the face you have when a waiter says they only have Pepsi products."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121682",
+   "task": "Make the face you have when somebody suggests playing Monopoly."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121683",
+   "task": "Make your superhero face."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121684",
+   "task": "Make the face you’d have while riding a mechanical bull."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121685",
+   "task": "Make your “ready to party” face."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121686",
+   "task": "Make your dance floor face."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121688",
+   "task": "Make the face you’d make in a hot tub."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121689",
+   "task": "Make the face you’d have after eating too much."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121690",
+   "task": "Make your figure skating face."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121691",
+   "task": "Make the face you’d have while sneaking past a sleeping bear."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121692",
+   "task": "Make the face you’d have watching a baby be born.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121694",
+   "task": "Make your workout face."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121695",
+   "task": "Make the face you’d have if everyone in this room was nude.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121696",
+   "task": "Make the face you’d have solving a hard math problem."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121697",
+   "task": "Make your seduction face.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121698",
+   "task": "Make the face you’d have if your underwear is too tight.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121699",
+   "task": "Make the face you have when you’re OVER it."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121701",
+   "task": "Make the face you have when someone tells a terrible joke."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121703",
+   "task": "Make the face you have when you’ve drunk too much coffee."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121704",
+   "task": "Make the face you’d have if someone told you a shocking secret, but you secretly already knew it."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121705",
+   "task": "Make your poker face."
+  },
+  {
+   "appearance": "EARLY",
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "121706",
+   "task": "Make the face you have when you step out to 90-degree weather."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121707",
+   "task": "Make the face you’d have if you were covered in puppies."
+  },
+  {
+   "appearance": "LATE",
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "121708",
+   "task": "Make the face you’d have if you were getting audited by the IRS."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121710",
+   "task": "Make your hypnotist face."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121711",
+   "task": "Make your tuba-playing face."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121712",
+   "task": "Make the face you’d make to get a bartender’s attention.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121713",
+   "task": "Make the face you would make at a snooty art gallery."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121716",
+   "task": "Make the face you have when you’re breaking up with someone.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121717",
+   "task": "Make your professional magician face."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121718",
+   "task": "Make your “moving in for a kiss” face.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121719",
+   "task": "Make the face you’d make if your best friend just betrayed you."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121720",
+   "task": "Make your \"underwater\" face."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121721",
+   "task": "Make your “food poisoning” face."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121722",
+   "task": "Make your “Frankenstein” face."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121723",
+   "task": "Make your moody teenager face."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121724",
+   "task": "Make the face you’d make snuggled by a fire."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121726",
+   "task": "Make the face you’d make if you went through puberty in three seconds.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121727",
+   "task": "Make the face you’d make if you were trying to levitate a pencil with your mind."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121728",
+   "task": "Make the face you’d make if you’re about to fire someone."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121730",
+   "task": "Make the face you’d make if you suspect someone in this room is a murderer.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121731",
+   "task": "Make your “ice cream headache” face."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121732",
+   "task": "Make the face you’d make while you bet a million dollars on a spin of the roulette table.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121734",
+   "task": "Make the face you have while you unwrap a gift from your grandmother."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121735",
+   "task": "Make the face you had when taking a school photo."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121737",
+   "task": "Make any face you want, but do it with your eyes closed."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121738",
+   "task": "Make the face you would have if you lost the Academy Award."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121739",
+   "task": "Make the face you’d have if you have to secretly pee really bad."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121740",
+   "task": "Make the face you’d have if you saw the Grand Canyon for the first time."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121741",
+   "task": "Make the face you’d have if you saw how hot dogs are made."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121742",
+   "task": "Make the face you’d have at a nudist resort.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121744",
+   "task": "Make the face you’d have while watching a dirty movie with your parents.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121745",
+   "task": "Make the face you typically have on Monday mornings."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121746",
+   "task": "Make the face you’d have in France."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121747",
+   "task": "Make a super sexy face.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121748",
+   "task": "Make the face you’d have when meeting your new cellmate.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121749",
+   "task": "Make your roller coaster face."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121750",
+   "task": "Make a face you’d have while watching a baseball game."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121752",
+   "task": "Make a face you’d have while getting a massage."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121753",
+   "task": "Make a face you’d have while in a voting booth.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121754",
+   "task": "Make the face you’d make while petting a kitten."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121983",
+   "starterContent": true,
+   "task": "Make the face you’d have after years spent alone in the cold vastness of space."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121984",
+   "starterContent": true,
+   "task": "The face you’d make when your child serves you breakfast in bed and it’s all eggshells.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121985",
+   "starterContent": true,
+   "task": "Make the face of an evil scientist FINALLY re-animating a corpse.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121986",
+   "starterContent": true,
+   "task": "Make a face like you’re an actual deer in actual headlights."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121987",
+   "starterContent": true,
+   "task": "Make the face you’d have after you pushed out a kidney stone.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121989",
+   "starterContent": true,
+   "task": "Make the face you’d have if you ran into a 50-foot-tall woman."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121991",
+   "starterContent": true,
+   "task": "Make the face you’d make if someone gave you a baby bunny."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121992",
+   "starterContent": true,
+   "task": "The face you’d make watching the love of your life’s wedding... from the back row.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121993",
+   "starterContent": true,
+   "task": "The face you make when you’re killing it during your wedding speech."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121995",
+   "starterContent": true,
+   "task": "The face you’d have while inside an extremely hot football mascot costume."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122096",
+   "task": "The face you make when the bill is way higher than you thought it would be."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122097",
+   "task": "The face you make when you just remembered you were boiling an egg... an hour ago."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122098",
+   "task": "The face you make when you've definitely just burned the roof of your mouth."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122099",
+   "task": "The face you make when your phone dies and you have to just... exist."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122100",
+   "task": "Your face when an ex makes a friend request.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122101",
+   "task": "Your face when you hear that someone’s got a big ol’ crush on you.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122102",
+   "task": "Your face when you're pretending to read on the subway."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122103",
+   "task": "Make a face like you're in the 1800s and it's time to take a photo."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122104",
+   "task": "Make the face a cat makes when it sees a bird outside the window."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122105",
+   "task": "Make the face a celebrity makes when a fan approaches them on the street."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122106",
+   "task": "Make the face of a dog watching every other pet in the shelter get adopted."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122107",
+   "task": "Make the face you make after falling in public."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122108",
+   "task": "Make the face you make when someone doesn't pick up after their dog."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122109",
+   "task": "Make the face you'd make if there was suddenly a bird in your house."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122110",
+   "task": "The face you'd make if you woke up to discover you were STILL stuck in a time loop."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122111",
+   "task": "Make the face you'd make if your dentist was disappointed with your oral care."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122112",
+   "task": "Make the face you'd make when you realize the old guys sitting next to you are actually Weezer."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122113",
+   "task": "Make the face you'd make when your building's fire alarm goes off."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122114",
+   "task": "Make the face you'd make while watching a gripping nature documentary."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122115",
+   "task": "Make your “I’m five years old and I can’t find my mom in the supermarket” face."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122124",
+   "starterContent": true,
+   "task": "Make the face you’d make if someone swooped in and stole the parking space you were waiting for."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122126",
+   "starterContent": true,
+   "task": "Make the face you make when the groom’s personal vows are weirdly sensual.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122127",
+   "starterContent": true,
+   "task": "Make the face you’d make if you heard your hairdresser quietly go, “Oops.”"
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122129",
+   "starterContent": true,
+   "task": "Make the face you’d make before mercy killing your friend who just turned zombie.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122130",
+   "starterContent": true,
+   "task": "Make the face you make when everyone’s talking over the movie you put on."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122131",
+   "starterContent": true,
+   "task": "Make the face you make when you think you’ve figured out how the magic trick works."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122132",
+   "starterContent": true,
+   "task": "The face you make when you arrive 16 minutes late and they already gave away your reservation."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122133",
+   "starterContent": true,
+   "task": "Make the face you’d make if your daughter introduced you to her puppet boyfriend.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122146",
+   "starterContent": true,
+   "task": "Make the face you’d have while farting in a packed elevator."
+  },
+  {
+   "appearance": "EARLY",
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "122147",
+   "starterContent": true,
+   "task": "The face you’d make if your date took you to Medieval Times."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122148",
+   "starterContent": true,
+   "task": "The face you make when you don’t want a street canvasser to talk to you."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122149",
+   "starterContent": true,
+   "task": "Make the face you’d make after sniffing a Tupperware of three-day old tuna salad."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122150",
+   "starterContent": true,
+   "task": "Make the face you’d make as you propose to the love of your life!",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122151",
+   "starterContent": true,
+   "task": "The face you make when you see you’re sitting between two babies on the airplane."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122152",
+   "starterContent": true,
+   "task": "Make the face you’d have after doing the splits."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122153",
+   "starterContent": true,
+   "task": "Make the face you make when you actually grab a toy with the claw machine."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122156",
+   "starterContent": true,
+   "task": "Make the face you make when attempting to chew a way-too-big bite."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122157",
+   "starterContent": true,
+   "task": "Make the face you’d make if a donkey full-on kicked ya in the head."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122158",
+   "starterContent": true,
+   "task": "Make the face you make while the waiter grates cheese on your pasta."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122159",
+   "starterContent": true,
+   "task": "Make the face you make when you’re seeing a commercial for the 804th time today."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122241",
+   "starterContent": true,
+   "task": "Make the face you’d make after someone spat in your face."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122242",
+   "starterContent": true,
+   "task": "The face you make when it is taking forevvvvvvver to cut the birthday cake."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122243",
+   "starterContent": true,
+   "task": "Make the face you’d have while attending the best concert of your life."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122244",
+   "starterContent": true,
+   "task": "Make the face you’d have if someone proposed to you.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122245",
+   "starterContent": true,
+   "task": "The face you have while walking behind a very... very... slow... walker."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122276",
+   "starterContent": true,
+   "task": "The face you’d make on your third ride in a row on “It’s a Small World” at Disney World."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122278",
+   "starterContent": true,
+   "task": "The face you make when someone refers to a sport as “sportsball.”"
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122279",
+   "starterContent": true,
+   "task": "The face you’d make for the “Glambot” camera at a Hollywood awards show."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122280",
+   "starterContent": true,
+   "task": "The face you’d make if someone here didn't know who Kermit the Frog was."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122287",
+   "starterContent": true,
+   "task": "The face you’d make after sinking a half-court shot to win a car."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122293",
+   "starterContent": true,
+   "task": "The face you make when you realize you’re on the Jumbotron."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122296",
+   "starterContent": true,
+   "task": "The face you make when the restaurant staff is singing \"Happy Birthday\" to you."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122299",
+   "starterContent": true,
+   "task": "The face you make when you touch food at the bottom of the sink."
+  }
+ ]
+}

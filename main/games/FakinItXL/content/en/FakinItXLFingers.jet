@@ -1,0 +1,1561 @@
+{
+ "content": [
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120569",
+   "isInRoomOnly": false,
+   "task": "Levez un doigt par tasse de café bue aujourd’hui."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120570",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts que de personnes vivant actuellement chez vous."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120571",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts que de voitures que vous avez possédées dans votre vie."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120572",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts que d’animaux de compagnie que vous avez actuellement."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120573",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts que de paires de chaussures que vous possédez."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120574",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts qu’il y a de trous dans vos sous-vêtements, y compris ceux prévus pour faire pipi.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120575",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts que d’heures écoulées depuis votre dernier caca."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120576",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts que le dernier chiffre de votre année de naissance."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120577",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts que de caries que vous avez eues à l’âge adulte.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120578",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts qu’il y a de « e » dans votre nom de famille."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120581",
+   "isInRoomOnly": true,
+   "task": "Levez cinq doigts si votre prénom commence par « J » ; sept sinon."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120582",
+   "isInRoomOnly": false,
+   "task": "Levez un doigt par seconde qu’a duré votre plus long pet."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120583",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts que de steaks que vous avez mangés le mois dernier."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120584",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts que l’heure à laquelle vous vous êtes levés aujourd’hui."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120585",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts que vous voulez, mais uniquement sur votre main GAUCHE."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120586",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts que de parts de pizza que vous avez mangées cette semaine."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120587",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de fois où vous avez été contrôlés ou verbalisés pour excès de vitesse.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120589",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de couches de vêtements que vous portez actuellement."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120591",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts que votre pointure moins 35."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120592",
+   "isInRoomOnly": false,
+   "task": "Levez le nombre minimum de doigts dont vous avez besoin pour vous essuyer les fesses.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120593",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts que de fois où vous allez généralement à la salle de sport chaque semaine."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120594",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts que le nombre de verres qu’il vous faut pour être ivres.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120595",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts qu’il y a de joueurs dans cette partie."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120596",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts que de services de streaming vidéo auxquels vous êtes abonnés, comme Netflix, Hulu, etc."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "Make a gesture with one hand.",
+   "id": "120597",
+   "isInRoomOnly": true,
+   "task": "Levez uniquement vos doigts extérieurs."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120598",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de fois où vous avez été virés d’un emploi.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120600",
+   "isInRoomOnly": true,
+   "task": "Levez de 1 à 10 doigts selon votre niveau en bricolage."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120601",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts que de fois où vous vous êtes rasé les jambes ce mois-ci.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120605",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de vols en avion que vous avez pris au cours de l’année écoulée."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120606",
+   "isInRoomOnly": false,
+   "task": "Levez un nombre impair de doigts si vous êtes nés entre juin et décembre."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120607",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de maillots de sport que vous possédez."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120608",
+   "isInRoomOnly": true,
+   "task": "Levez le nombre de doigts correspondant à la taille idéale de votre partenaire, arrondie au pied le plus proche.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120611",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que d’universités ou d’établissements d’enseignement supérieur que vous avez fréquentés.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120612",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que le nombre minimum de belles chaussures qu’un homme adulte devrait posséder."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120613",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de rouleaux de papier toilette que votre foyer utilise en une semaine normale."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120614",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que l’âge auquel vous avez arrêté de porter des couches. Probablement."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120615",
+   "isInRoomOnly": false,
+   "task": "Levez un nombre de doigts qui soit aussi un nombre premier."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120619",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que vous avez d’oncles."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120621",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que d’ingrédients supplémentaires que vous ajoutez à une tasse de café classique."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120622",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts que le nombre de rendez-vous qu’il vous faudrait avant de considérer quelqu’un comme votre petit ami ou votre petite amie.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "120624",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de pancakes que vous mangeriez habituellement dans une pile."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120625",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts qu’il y a de continents."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120627",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts que de fois où vous vous êtes douchés cette semaine."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120628",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que vous avez de frères et sœurs."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120629",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts qu’il y a de poupées chez vous."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120630",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de boissons alcoolisées que vous avez bues ces dernières 24 heures.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120632",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de pays étrangers que vous avez visités."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120635",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de livres que vous avez lus ces six derniers mois."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120636",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que d’heures de télévision que vous regardez lors d’une soirée moyenne."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120637",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de fois où vous avez reçu un coup de poing.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120638",
+   "isInRoomOnly": false,
+   "task": "Levez le nombre de doigts correspondant à ce que vous avez fait aux toilettes la dernière fois que vous y êtes allés."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120639",
+   "isInRoomOnly": true,
+   "task": "Levez le nombre maximum de doigts que vous pensez pouvoir mettre confortablement dans votre bouche."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "120640",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de miles que vous pensez parcourir à pied lors d’une journée moyenne."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120642",
+   "isInRoomOnly": false,
+   "task": "Levez un nombre pair de doigts."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120643",
+   "isInRoomOnly": false,
+   "task": "Levez un nombre impair de doigts."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120644",
+   "isInRoomOnly": true,
+   "task": "Levez plus de cinq doigts, mais moins de neuf."
+  },
+  {
+   "appearance": "LATE",
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "120645",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts que votre taille en pieds. Par exemple : 5 pieds, cinq doigts."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120646",
+   "isInRoomOnly": false,
+   "task": "Levez un nombre de doigts que vous n’avez PAS encore levé dans cette partie."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120744",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts que vous avez de tatouages.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120745",
+   "isInRoomOnly": true,
+   "task": "Levez le nombre de doigts correspondant à l’heure à laquelle vous vous réveillez chaque matin."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120747",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de fois où vous lavez vos draps en un mois."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120748",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts que le nombre de jours d’affilée pendant lesquels vous utilisez généralement la même serviette de bain."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120751",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts qu’il y a de mois comptant 30 jours."
+  },
+  {
+   "appearance": "LATE",
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "120752",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts qu’il y a de provinces canadiennes… probablement."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120753",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de cartes qu’on vous distribue habituellement au poker."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120754",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts qu’il y a de bouteilles de vin chez vous.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "120756",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que le nombre d’années qu’a duré, selon vous, la guerre de Sécession."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120758",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de fois où vous avez fait caca dans les bois.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120759",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que la dernière fois."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120760",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de garnitures que vous commandez généralement sur une pizza."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120761",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts que le nombre de suites de Fast & Furious que vous pensez qu’il existe."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120763",
+   "isInRoomOnly": true,
+   "task": "Levez un nombre de doigts, 10 représentant l’enthousiasme maximum, correspondant à votre envie d’aller voir un spectacle de magie."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120764",
+   "isInRoomOnly": true,
+   "task": "Levez le nombre de doigts correspondant à la position alphabétique de votre nom de famille parmi ceux des autres joueurs."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "120765",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts que le nombre d’équipes que vous pensez qu’il y a dans la NFC West."
+  },
+  {
+   "appearance": "EARLY",
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "120768",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts que vous avez actuellement de billets de 1 dollar dans votre portefeuille."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120769",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts que de poches que comporte votre tenue actuelle."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120770",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts que de consoles de jeux vidéo que vous possédez."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "Hold up fingers on both hands.",
+   "id": "120791",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts que vous voulez sur votre main gauche, mais deux fois moins sur votre main droite."
+  },
+  {
+   "appearance": "EARLY",
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "120800",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts qu’il y a eu d’élections présidentielles de votre vivant.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120802",
+   "isInRoomOnly": false,
+   "task": "Levez un nombre impair de doigts si votre nombril ressort. Un nombre pair s’il est rentré."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120803",
+   "isInRoomOnly": true,
+   "task": "Levez le nombre de doigts correspondant au nombre de chats à partir duquel ça fait trop de chats."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120873",
+   "isInRoomOnly": true,
+   "task": "Levez le ou les doigts qui crient « uwu » à votre place ;D"
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "Make a gesture with one hand.",
+   "id": "120874",
+   "isInRoomOnly": true,
+   "task": "Inventez un geste qui signifie probablement quelque chose de MAL en Europe.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120877",
+   "isInRoomOnly": true,
+   "task": "Levez le doigt qui est le papa.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120878",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de fois où vous avez assisté à un accouchement.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120879",
+   "isInRoomOnly": false,
+   "task": "Levez de 1 à 5 doigts pour indiquer à quel point vous êtes proches de péter, là, tout de suite."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120890",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de coups de couteau auxquels vous pensez pouvoir survivre.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120891",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de fois où vous avez sérieusement frappé quelqu’un à coups de poing.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "Hold up a number of fingers between 1 and 10.",
+   "id": "120892",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts que de Commandements que vous avez enfreints cette semaine.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120894",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de membres de Radiohead que vous pouvez citer, gros nerds."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120899",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts que de boissons alcoolisées que vous comptez boire ce soir.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120904",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de personnes à qui vous avez dit « Je t’aime » sans le penser.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120905",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de fois où vous êtes tombés amoureux du ou de la partenaire d’un ami.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120906",
+   "isInRoomOnly": false,
+   "task": "Levez de 1 à 5 doigts pour indiquer à quel point vous trouvez le chant a cappella sexy.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "Make a one-handed gesture.",
+   "id": "120907",
+   "isInRoomOnly": true,
+   "task": "Faites un geste qui veut dire « trou du cul qui gratte ».",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120927",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de fois où vous pourriez câliner un cochon dans une ferme pédagogique avant que ça devienne bizarre.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "Make a two-handed gesture.",
+   "id": "120949",
+   "isInRoomOnly": true,
+   "task": "Faites comme si vous teniez un hot-dog Costco d’un pied de long."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120950",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de fois où vous avez été TRAHIS par les gens avec qui vous jouez.",
+   "x": false
+  },
+  {
+   "appearance": "LATE",
+   "countrySpecific": true,
+   "fakerHint": "Hold up a number 1-10.",
+   "id": "120953",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts que de milliers de dollars de dettes que vous seriez à l’aise d’avoir.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120958",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que vous avez d’ennemis jurés."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120959",
+   "isInRoomOnly": false,
+   "task": "Levez de 1 à 5 doigts selon l’importance de votre besoin de validation à l’âge adulte, compte tenu de la façon dont vous avez été élevés.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120962",
+   "isInRoomOnly": false,
+   "task": "Levez de 1 à 5 doigts pour indiquer à quel point vous pensez être susceptibles de rejoindre une secte.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120965",
+   "isInRoomOnly": false,
+   "task": "Levez de 1 à 5 doigts selon votre capacité à vous gratter les parties intimes sans vous faire remarquer.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120966",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de mascottes publicitaires gays que vous pouvez citer.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120967",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de pièces d’échecs que vous pourriez mettre dans votre bouche."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120975",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que le nombre d’heures qu’il faudrait à ce groupe pour remarquer votre disparition."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "Hold up more than one finger.",
+   "id": "120976",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts que vous pouvez en mettre confortablement dans votre bouche.",
+   "x": false
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "Make a one-handed gesture.",
+   "id": "120977",
+   "isInRoomOnly": true,
+   "task": "Si vous connaissez la langue des signes, signez un gros mot ! Sinon, restez assis en silence et ayez honte.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120978",
+   "isInRoomOnly": false,
+   "task": "Levez de 1 à 5 doigts pour indiquer à quel point votre présence sur les réseaux sociaux reflète honnêtement votre vraie vie.",
+   "x": false
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120981",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de vaches entières que vous avez probablement mangées au cours de votre vie.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120986",
+   "isInRoomOnly": false,
+   "task": "Levez de 1 à 5 doigts pour indiquer à quel point vous êtes proches d’une crise existentielle en ce moment."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "Hold up a finger.",
+   "id": "120987",
+   "isInRoomOnly": true,
+   "task": "Levez le doigt que vous léchez le plus.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "Make a one-handed gesture.",
+   "id": "120988",
+   "isInRoomOnly": true,
+   "task": "Faites comme si vous retiriez quelque chose de la gueule d’un chien."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120992",
+   "isInRoomOnly": false,
+   "starterContent": false,
+   "task": "Levez autant de doigts que de fois où vous avez bouché les toilettes chez quelqu’un d’autre."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "Make a gesture with all your fingers.",
+   "id": "120993",
+   "isInRoomOnly": true,
+   "isValid": "numGamesPlayedEver >= 2",
+   "task": "Remuez vos doigts comme un tas de serpents… c’est tout… HA HA HA HA… OUI !"
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121967",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez le nombre de doigts correspondant au nombre d’heures idéal avant de faire une pause lors d’un long trajet en voiture."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121968",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts qu’il en faut pour faire le signe de la paix."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121970",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts que le nombre d’heures qu’il vous faut pour nettoyer votre logement."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121971",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts que le nombre maximum d’enfants que vous pourriez supporter de garder."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121972",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez de 1 à 5 doigts pour indiquer à quel point vous avez besoin de prendre une douche en ce moment."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121973",
+   "isInRoomOnly": true,
+   "starterContent": true,
+   "task": "Levez de 1 à 5 doigts pour indiquer à quel point vous connaissez bien la personne à votre droite."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "Make a gesture with one hand.",
+   "id": "121975",
+   "isInRoomOnly": true,
+   "starterContent": true,
+   "task": "Placez vos doigts comme ceux d’un paresseux à trois doigts."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121976",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts que de cheeseburgers que vous pensez pouvoir manger sans vomir."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121977",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts qu’il en faut pour faire un cœur coréen avec les doigts."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122034",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts que de films que vous avez quittés avant la fin au cours de votre vie."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122035",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que d’émissions de télé-réalité que vous suivez beaucoup trop sérieusement."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122036",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de contraventions pour excès de vitesse que vous avez reçues dans votre vie.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122037",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de produits d’origine animale que vous avez mangés aujourd’hui.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122038",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de sacs ou de valises que vous emportez habituellement en vacances."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122039",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts qu’il y a de bases sur un terrain de baseball."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122041",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de planches que vous pensez pouvoir casser d’un coup de karaté."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122043",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de fois où vous êtes allés à la banque ce mois-ci."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122044",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de condiments qui, selon vous, ont leur place sur un hot-dog."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122045",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts qu’il y a de pays nommés « Japon »."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122046",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de donuts que vous pouvez engloutir confortablement en vingt minutes."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122047",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que d’enfants que vous aimeriez avoir à l’avenir.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122048",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de chevaux que vous avez possédés."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122049",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de minutes pendant lesquelles vous pouvez retenir votre respiration."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122050",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que vous avez d’ennemis jurés au travail.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122051",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de passagers qui peuvent voyager en toute sécurité dans une berline moyenne."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122052",
+   "isInRoomOnly": false,
+   "task": "Levez autant de doigts que de shots que vous seriez à l’aise de boire un soir de semaine où vous travaillez le lendemain.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122053",
+   "isInRoomOnly": false,
+   "task": "Levez le nombre de doigts correspondant au nombre minimum de douches qu’une personne devrait prendre chaque semaine."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122054",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts que le nombre idéal d’amis dans un groupe d’amis."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122055",
+   "isInRoomOnly": true,
+   "task": "Levez autant de doigts que de fois où vous avez utilisé du fil dentaire cette semaine."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122125",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts que le nombre de Beatles OU de Chainsmokers."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122134",
+   "isInRoomOnly": true,
+   "starterContent": true,
+   "task": "Levez autant de doigts que de SMS non lus que vous avez sur votre téléphone en ce moment."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122135",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez de 1 à 5 doigts pour indiquer à quel point vous avez faim en ce moment."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122137",
+   "isInRoomOnly": true,
+   "starterContent": true,
+   "task": "Levez autant de doigts que d’animaux que vous avez touchés aujourd’hui."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122138",
+   "isInRoomOnly": true,
+   "starterContent": true,
+   "task": "Levez autant de doigts que de fois où vous avez vu le film [i]Morbius[/i]."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122139",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts que de fois où vous avez vu une pièce de théâtre au cours de l’année écoulée."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122160",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts que d’œufs que vous voudriez dans une omelette."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122161",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts que de logements avec piscine dans lesquels vous avez vécu."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122163",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts que de fois où quelqu’un que vous trouviez sexy était en fait juste australien.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122166",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts que de cafés que vous avez achetés aujourd’hui."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122170",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts que de numéros de téléphone que vous connaissez par cœur."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122171",
+   "isInRoomOnly": true,
+   "starterContent": true,
+   "task": "Levez le nombre de doigts correspondant à l’heure à laquelle une soirée de folie devrait commencer.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122174",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts que le nombre de secondes que devrait durer une poignée de main."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122184",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts que de chiens que vous considérez personnellement comme vos amis."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122193",
+   "isInRoomOnly": true,
+   "starterContent": true,
+   "task": "Levez autant de doigts que d’heures par jour que vous passez sur les réseaux sociaux."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122195",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez le nombre de doigts que vous pourriez confortablement mettre dans votre nombril."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122198",
+   "isInRoomOnly": true,
+   "starterContent": true,
+   "task": "Levez autant de doigts que d’opérations chirurgicales que vous avez subies."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122199",
+   "isInRoomOnly": true,
+   "starterContent": true,
+   "task": "Levez le nombre de doigts correspondant à l’âge auquel les enfants sont les PLUS agaçants.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122200",
+   "isInRoomOnly": true,
+   "starterContent": true,
+   "task": "Levez autant de doigts que de fêtes religieuses que vous célébrez systématiquement."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122202",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts que le nombre de compliments qu’il vous faudrait avant de croire que votre nouvelle coupe vous va bien."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122203",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts que de chansons qu’il faut chanter pour réussir une soirée karaoké."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "122205",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts que le nombre de points rapportés par un grand chelem au baseball.",
+   "x": false
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122225",
+   "isInRoomOnly": true,
+   "starterContent": true,
+   "task": "Levez un doigt pour chaque photo sexy destinée à attirer l’attention que vous avez publiée en ligne ce mois-ci.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122257",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts que d’alarmes que vous devez programmer pour vous réveiller le matin."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122258",
+   "isInRoomOnly": true,
+   "starterContent": true,
+   "task": "Levez autant de doigts qu’il y a d’oreillers sur votre lit."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122259",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts que le nombre de jours pendant lesquels il est acceptable de laisser une assiette sale dans l’évier."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122261",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez un doigt pour chaque fois que vous avez rompu avec quelqu’un par message.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122262",
+   "isInRoomOnly": true,
+   "starterContent": true,
+   "task": "Levez autant de doigts que le nombre de fois d’affilée où vous pourriez supporter d’écouter « All I Want for Christmas Is You »."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122264",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts que de comptes Instagram que vous possédez."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122265",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts que le nombre d’heures avant un vol auxquelles vous arrivez à l’aéroport."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122271",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts que de fois où vous laisseriez quelqu’un prononcer Beyoncé « Bee Once » avant de le corriger."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122272",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez de 1 à 5 doigts pour indiquer la probabilité que vous regardiez une série qu’on vous recommande."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122273",
+   "isInRoomOnly": true,
+   "starterContent": true,
+   "task": "Levez autant de doigts que vous avez d’autocollants sur votre ordinateur portable."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122289",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez de 1 à 5 doigts pour indiquer votre niveau de prudence lorsque vous approchez un cheval."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122381",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts que de tenues différentes que vous portez lors d’une journée normale."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122382",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts que le nombre d’essais qu’il vous faut généralement pour réussir un bon selfie."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122385",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez le nombre de doigts correspondant au nombre acceptable de messages à envoyer à votre crush avant d’obtenir une réponse.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122387",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez le nombre de doigts correspondant au nombre de jours qu’il vous faut généralement pour défaire votre valise après un voyage."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122388",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts que d’applications de rencontre que vous avez essayées.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122389",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts que de séries télé que vous avez regardées du début à la fin cette année."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122390",
+   "isInRoomOnly": true,
+   "starterContent": true,
+   "task": "Levez autant de doigts que le nombre de personnes qui, selon vous, font partie du groupe BTS."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122391",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts que de personnes célèbres que vous connaissez personnellement."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122392",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts que de fois où vous avez appelé votre mère cette semaine.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122393",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts que d’heures que vous passeriez généralement dans un musée d’art."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122394",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts que de minutes que vous attendriez devant des toilettes verrouillées avant de frapper."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122397",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts que de jours pendant lesquels vous pouvez porter un T-shirt avant qu’il soit « sale »."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122406",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts que de soirs par semaine que vous consacrez à regarder du sport."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122407",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts que de fois où vous avez été interviewés par un média."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122408",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts que le nombre maximum de jours que devrait durer un enterrement de vie de jeune fille.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "122410",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts que de morceaux de poisson que vous vous attendriez à recevoir dans une commande de sashimis à 22 dollars."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122411",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts que le nombre maximum de secondes qui peuvent s’écouler entre une insulte et une bonne répartie."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122428",
+   "isInRoomOnly": true,
+   "starterContent": true,
+   "task": "Levez autant de doigts que d’élèves de quatrième année de primaire que vous accepteriez d’accompagner lors d’une sortie scolaire."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122434",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez le nombre de doigts correspondant au nombre de propriétés qu’une personne devrait posséder pour que vous la considériez VRAIMENT riche."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122435",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez autant de doigts que d’escape games dont vous avez réussi à vous échapper."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122438",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez un doigt pour chaque balle que vous savez pouvoir jongler correctement."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122439",
+   "isInRoomOnly": true,
+   "starterContent": true,
+   "task": "Levez autant de doigts que le nombre maximum de peluches acceptable sur un lit."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122441",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez un doigt pour chaque couleur qu’ont déjà eue vos cheveux."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122446",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Levez un doigt pour chaque fois que vous avez mangé chez McDonald’s ce mois-ci."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122517",
+   "isInRoomOnly": false,
+   "task": "Levez de 1 à 5 doigts pour indiquer à quel point vous jurez dans les conversations de tous les jours.",
+   "x": true
+  }
+ ]
+}
