@@ -1,0 +1,2014 @@
+{
+ "content": [
+  {
+   "fakerHint": "",
+   "id": "121034",
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Velours",
+    "Bois non poncé",
+    "Cuir"
+   ],
+   "x": false
+  },
+  {
+   "fakerHint": "",
+   "id": "121035",
+   "starterContent": false,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Peau de dauphin",
+    "Plage sablonneuse",
+    "Évent de dauphin"
+   ],
+   "x": false
+  },
+  {
+   "fakerHint": "",
+   "id": "121037",
+   "starterContent": false,
+   "subcategory": "MIAM-BERK",
+   "tasks": [
+    "Latex",
+    "Huile d’olive",
+    "Crème pour les mains"
+   ],
+   "x": true
+  },
+  {
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "121039",
+   "subcategory": "COMEDIE-TRAGEDIE",
+   "tasks": [
+    "Une bagarre dans un Waffle House",
+    "Des petits chiens blancs tout croûteux",
+    "Margaritaville"
+   ],
+   "x": false
+  },
+  {
+   "fakerHint": "",
+   "id": "121040",
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Films d’action",
+    "Comédies musicales",
+    "Films d’Adam Sandler"
+   ],
+   "x": false
+  },
+  {
+   "fakerHint": "",
+   "id": "121041",
+   "subcategory": "COMEDIE-TRAGEDIE",
+   "tasks": [
+    "De la pluie le jour d’un mariage",
+    "Une bagarre entre demoiselles d’honneur",
+    "Un enfant vomit pendant un mariage"
+   ],
+   "x": false
+  },
+  {
+   "fakerHint": "",
+   "id": "121125",
+   "subcategory": "COMEDIE-TRAGEDIE",
+   "tasks": [
+    "Rater son vol pour rentrer à Noël",
+    "Rater son train pour aller au travail",
+    "Rater la naissance de son enfant"
+   ],
+   "x": true
+  },
+  {
+   "fakerHint": "",
+   "id": "121129",
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Dormir",
+    "Être réveillé",
+    "Faire une sieste l’après-midi"
+   ],
+   "x": false
+  },
+  {
+   "fakerHint": "",
+   "id": "121130",
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Prier",
+    "Chanter au karaoké",
+    "Parler de trains"
+   ],
+   "x": false
+  },
+  {
+   "fakerHint": "",
+   "id": "121131",
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Épilation du maillot",
+    "Casser un verre",
+    "Jurer"
+   ],
+   "x": true
+  },
+  {
+   "fakerHint": "",
+   "id": "121137",
+   "subcategory": "COMEDIE-TRAGEDIE",
+   "tasks": [
+    "L’Amérique",
+    "Être propriétaire de son logement",
+    "La puberté"
+   ],
+   "x": false
+  },
+  {
+   "fakerHint": "",
+   "id": "121138",
+   "subcategory": "COMEDIE-TRAGEDIE",
+   "tasks": [
+    "Avoir un appareil de contention dentaire",
+    "Se faire une frange",
+    "Recevoir une bague de promesse"
+   ],
+   "x": true
+  },
+  {
+   "fakerHint": "",
+   "id": "121139",
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Les chatouilles",
+    "Un énorme éternuement",
+    "Se vanter"
+   ],
+   "x": false
+  },
+  {
+   "fakerHint": "",
+   "id": "121140",
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Faire des commérages",
+    "Utiliser du fil dentaire",
+    "Les turbulences"
+   ],
+   "x": false
+  },
+  {
+   "fakerHint": "",
+   "id": "121141",
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Sirop de maïs à haute teneur en fructose",
+    "Les massages des pieds",
+    "Laisser un pourboire"
+   ],
+   "x": false
+  },
+  {
+   "fakerHint": "",
+   "id": "121142",
+   "subcategory": "MIAM-BERK",
+   "tasks": [
+    "Toucher du chocolat fondu",
+    "Avoir de l’œuf cru sur le visage",
+    "S’asseoir sur une tarte"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121144",
+   "subcategory": "COMEDIE-TRAGEDIE",
+   "tasks": [
+    "Un acteur rate son entrée",
+    "Un oncle danse à un mariage",
+    "Oublier les paroles de l’hymne national"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121145",
+   "subcategory": "COMEDIE-TRAGEDIE",
+   "tasks": [
+    "Une tache sur ses sous-vêtements",
+    "Un poisson moche",
+    "Mâcher un chewing-gum en embrassant quelqu’un"
+   ],
+   "x": true
+  },
+  {
+   "fakerHint": "",
+   "id": "121146",
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Utiliser du fil dentaire",
+    "Se limer les ongles",
+    "Porter un string"
+   ],
+   "x": true
+  },
+  {
+   "fakerHint": "",
+   "id": "121147",
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Les bisous de chien",
+    "Les câlins de serpent",
+    "Un high five avec un gorille"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121148",
+   "starterContent": false,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Faire pipi",
+    "Faire caca",
+    "Les mathématiques"
+   ],
+   "x": true
+  },
+  {
+   "fakerHint": "",
+   "id": "121149",
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "La monarchie",
+    "Le capitalisme",
+    "Le socialisme"
+   ],
+   "x": true
+  },
+  {
+   "fakerHint": "",
+   "id": "121150",
+   "subcategory": "COMEDIE-TRAGEDIE",
+   "tasks": [
+    "Danser seul",
+    "Manger seul",
+    "Voyager seul"
+   ],
+   "x": false
+  },
+  {
+   "fakerHint": "",
+   "id": "121151",
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Être malade",
+    "Être en bonne santé",
+    "Être britannique"
+   ],
+   "x": false
+  },
+  {
+   "fakerHint": "",
+   "id": "121152",
+   "subcategory": "MIAM-BERK",
+   "tasks": [
+    "L’eau de Cologne",
+    "Flirter au travail",
+    "Les mots croisés"
+   ],
+   "x": true
+  },
+  {
+   "countrySpecific": false,
+   "fakerHint": "",
+   "id": "121153",
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Les oignons verts",
+    "Le revenu universel",
+    "Les sous-sols avec moquette"
+   ],
+   "x": false
+  },
+  {
+   "fakerHint": "",
+   "id": "121154",
+   "subcategory": "MIAM-BERK",
+   "tasks": [
+    "Le fromage à effilocher",
+    "Les coachs de vie",
+    "Les romans de fantasy"
+   ],
+   "x": false
+  },
+  {
+   "fakerHint": "",
+   "id": "121155",
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "L’école à la maison",
+    "Les sodas light",
+    "Les croisières"
+   ],
+   "x": false
+  },
+  {
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "121156",
+   "subcategory": "COMEDIE-TRAGEDIE",
+   "tasks": [
+    "Participer à un camp de théâtre",
+    "Participer à une fête du travail",
+    "Surveiller un bal de promo"
+   ],
+   "x": false
+  },
+  {
+   "fakerHint": "",
+   "id": "121157",
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "La télé-réalité",
+    "Les stages",
+    "Les cartes de crédit à 0 % de TAEG"
+   ],
+   "x": true
+  },
+  {
+   "fakerHint": "",
+   "id": "121158",
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Monter des meubles IKEA",
+    "Les théories du complot",
+    "Les animaux virtuels"
+   ],
+   "x": false
+  },
+  {
+   "fakerHint": "",
+   "id": "121159",
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Les marchés de cryptomonnaies",
+    "Les bonbons sans sucre",
+    "L’équilibre entre vie pro et vie perso"
+   ],
+   "x": false
+  },
+  {
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "121160",
+   "subcategory": "MIAM-BERK",
+   "tasks": [
+    "Lécher des timbres",
+    "Les salades détrempées",
+    "Le test présidentiel de condition physique"
+   ],
+   "x": false
+  },
+  {
+   "fakerHint": "",
+   "id": "121161",
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Porter une tenue de cérémonie",
+    "Porter une tenue de plage",
+    "Porter une tenue des années 2000"
+   ],
+   "x": false
+  },
+  {
+   "fakerHint": "",
+   "id": "121162",
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Voter",
+    "Un double cheeseburger",
+    "Gratter des piqûres d’insectes"
+   ],
+   "x": false
+  },
+  {
+   "fakerHint": "",
+   "id": "121163",
+   "subcategory": "MIAM-BERK",
+   "tasks": [
+    "Les médicaments contre le rhume",
+    "Une journée venteuse",
+    "Le chou kale"
+   ],
+   "x": false
+  },
+  {
+   "fakerHint": "",
+   "id": "121164",
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "La Saint-Valentin",
+    "Le velours",
+    "Passer l’aspirateur"
+   ],
+   "x": false
+  },
+  {
+   "fakerHint": "",
+   "id": "121172",
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Percer un bouton",
+    "Mettre de l’aloe vera sur un coup de soleil",
+    "Sucer un doigt coupé"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121173",
+   "subcategory": "COMEDIE-TRAGEDIE",
+   "tasks": [
+    "Péter",
+    "Vomir",
+    "Un éternuement qui ne vient jamais"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121174",
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Flirter avec un inconnu",
+    "Se faire poser un lapin",
+    "Mentir pour annuler des plans"
+   ],
+   "x": true
+  },
+  {
+   "fakerHint": "",
+   "id": "121184",
+   "subcategory": "MIAM-BERK",
+   "tasks": [
+    "Les bidets",
+    "Les beignets",
+    "Les bérets"
+   ],
+   "x": false
+  },
+  {
+   "fakerHint": "",
+   "id": "121609",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Faire des animaux en ballon",
+    "Progresser dans la vie",
+    "Faire des bébés"
+   ],
+   "x": true
+  },
+  {
+   "fakerHint": "",
+   "id": "121628",
+   "starterContent": true,
+   "subcategory": "MIAM-BERK",
+   "tasks": [
+    "Les huîtres",
+    "Les noix de Saint-Jacques",
+    "Le surimi"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121629",
+   "starterContent": true,
+   "subcategory": "MIAM-BERK",
+   "tasks": [
+    "La chaudrée de palourdes de Nouvelle-Angleterre",
+    "Le gaspacho",
+    "La bouillabaisse"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121630",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Se coucher tard",
+    "Se lever tôt",
+    "Les micro-siestes"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121760",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Les masques de boue",
+    "Les bains glacés",
+    "Les pédicures"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121761",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Donjons & Dragons",
+    "Les fêtes de la Renaissance",
+    "Avoir des amis"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121776",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Faire caca chez soi",
+    "Faire caca dans les bois",
+    "Faire caca dans un bus"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121777",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "La Saint-Valentin",
+    "Un lundi matin ordinaire",
+    "Halloween"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121783",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Les restaurants ouverts 24 h/24",
+    "De la nourriture léchée par un chien",
+    "Les sushis à volonté"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121808",
+   "starterContent": true,
+   "subcategory": "COMEDIE-TRAGEDIE",
+   "tasks": [
+    "Être marié depuis 40 ans",
+    "S’être marié 40 fois",
+    "Être marié à 40 personnes"
+   ],
+   "x": true
+  },
+  {
+   "fakerHint": "",
+   "id": "121809",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Le papier peint",
+    "Les rideaux de perles",
+    "De l’art représentant des nus dans le salon"
+   ],
+   "x": true
+  },
+  {
+   "fakerHint": "",
+   "id": "121810",
+   "starterContent": true,
+   "subcategory": "MIAM-BERK",
+   "tasks": [
+    "Mâcher des grains de pop-corn",
+    "La croûte de pizza laissée de côté",
+    "Un steak saignant et plein de sang"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121811",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "L’esthétique « cottagecore »",
+    "L’esthétique minimaliste",
+    "L’esthétique gothique"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121813",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Faire pipi dans l’océan",
+    "Faire pipi dans son pantalon",
+    "Faire pipi sous la douche"
+   ],
+   "x": true
+  },
+  {
+   "fakerHint": "",
+   "id": "121814",
+   "starterContent": true,
+   "subcategory": "MIAM-BERK",
+   "tasks": [
+    "Recevoir un poème d’amour",
+    "Se faire chanter une sérénade",
+    "Un tatouage de votre prénom"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121815",
+   "starterContent": true,
+   "subcategory": "COMEDIE-TRAGEDIE",
+   "tasks": [
+    "Un accident de jet-ski",
+    "Un accident aux toilettes",
+    "Un accident de voiture de clown"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121816",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Le speed dating",
+    "Le patinage de vitesse",
+    "Faire un excès de vitesse"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121817",
+   "starterContent": true,
+   "subcategory": "MIAM-BERK",
+   "tasks": [
+    "Embrasser son chien sur la bouche",
+    "Embrasser son père sur la bouche",
+    "Embrasser son partenaire sur la bouche"
+   ],
+   "x": true
+  },
+  {
+   "fakerHint": "",
+   "id": "121818",
+   "starterContent": true,
+   "subcategory": "COMEDIE-TRAGEDIE",
+   "tasks": [
+    "Être caricaturiste",
+    "Être artiste du sandwich",
+    "Être sculpteur de ballons"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121819",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Collectionner les timbres",
+    "Collectionner les Pokémon",
+    "Collectionner les Blu-ray"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121820",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Instagram",
+    "Tumblr",
+    "Snapchat"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121822",
+   "starterContent": true,
+   "subcategory": "COMEDIE-TRAGEDIE",
+   "tasks": [
+    "Rater son karaoké",
+    "Rater le cours de sport",
+    "Une relation qui bat de l’aile"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121823",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Faire de la plongée sous-marine",
+    "Fouiller dans les poubelles",
+    "Faire du parachutisme"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121824",
+   "starterContent": true,
+   "subcategory": "COMEDIE-TRAGEDIE",
+   "tasks": [
+    "Une promesse brisée",
+    "Un coccyx cassé",
+    "Un record de mangeur de tartes pulvérisé"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121825",
+   "starterContent": true,
+   "subcategory": "COMEDIE-TRAGEDIE",
+   "tasks": [
+    "Rater son avion",
+    "Rater les toilettes",
+    "Rater la cible au lancer de hache"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121827",
+   "starterContent": true,
+   "subcategory": "MIAM-BERK",
+   "tasks": [
+    "Appeler quelqu’un « mon mari »",
+    "Appeler quelqu’un « bae »",
+    "Appeler quelqu’un « mon amant »"
+   ],
+   "x": true
+  },
+  {
+   "fakerHint": "",
+   "id": "121828",
+   "starterContent": true,
+   "subcategory": "MIAM-BERK",
+   "tasks": [
+    "De la pizza de la veille",
+    "De la pizza vieille de 3 jours",
+    "De la pizza vieille de 2 semaines"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121829",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Le meilleur jongleur du monde",
+    "Le meilleur joueur de Scrabble du monde",
+    "Le meilleur guichetier de banque du monde"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121831",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Montrer ses parties à quelqu’un",
+    "Les flash mobs",
+    "The Flash"
+   ],
+   "x": true
+  },
+  {
+   "fakerHint": "",
+   "id": "121832",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "La Saint-Valentin",
+    "Le jour de la photo de classe",
+    "Le dimanche"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121833",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Une moustache",
+    "Une grosse barbe touffue",
+    "Un bouc"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121834",
+   "starterContent": true,
+   "subcategory": "COMEDIE-TRAGEDIE",
+   "tasks": [
+    "Tomber d’un taureau mécanique",
+    "Tomber d’un toboggan aquatique",
+    "Tomber d’un cheval"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121835",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Voler à l’étalage",
+    "Partir du restaurant sans payer",
+    "La fraude postale"
+   ],
+   "x": true
+  },
+  {
+   "fakerHint": "",
+   "id": "121836",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Les disques vinyles",
+    "L’iPod Nano",
+    "Un gramophone"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121837",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Les boys bands",
+    "Les Boy Scouts",
+    "Le petit ami de votre ami(e)"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121838",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Les arts martiaux mixtes",
+    "Le bullet journal",
+    "Le sudoku"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121839",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Le système solaire",
+    "Le système féodal",
+    "Le système métrique"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121840",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Jouer de l’air guitar",
+    "Jouer de la guitare électrique",
+    "Jouer à Guitar Hero 2"
+   ]
+  },
+  {
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "121841",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Les Savannah Bananas",
+    "Les Los Angeles Lakers",
+    "Les Harlem Globetrotters"
+   ]
+  },
+  {
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "121842",
+   "starterContent": true,
+   "subcategory": "MIAM-BERK",
+   "tasks": [
+    "Des aiguillettes de poulet panées",
+    "Des aiguillettes de poulet non panées",
+    "Des carottes"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121844",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Adam Driver",
+    "Michael B. Jordan",
+    "Jason Momoa"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121845",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Ms. Rachel",
+    "Barney",
+    "Daniel Tiger"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121846",
+   "starterContent": true,
+   "subcategory": "MIAM-BERK",
+   "tasks": [
+    "Le pigeon",
+    "L’oie",
+    "Le poulet"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121847",
+   "starterContent": true,
+   "subcategory": "MIAM-BERK",
+   "tasks": [
+    "Un œuf cru",
+    "De la chaudrée de palourdes",
+    "De la gelée de fraises"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121848",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Être juré d’assises",
+    "Payer ses impôts",
+    "Les élections locales"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121849",
+   "starterContent": true,
+   "subcategory": "MIAM-BERK",
+   "tasks": [
+    "Du thon blanc à l’huile d’olive",
+    "Du SPAM",
+    "De la pâte à biscuit crue"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121850",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Une demande en mariage à une fête de la Renaissance",
+    "Une demande en mariage au restaurant",
+    "Une demande en mariage à la tour Eiffel"
+   ]
+  },
+  {
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "121852",
+   "starterContent": true,
+   "subcategory": "COMEDIE-TRAGEDIE",
+   "tasks": [
+    "Une lune de miel à Dollywood",
+    "Une lune de miel dans le Missouri",
+    "Une lune de miel cinq ans en retard"
+   ],
+   "x": true
+  },
+  {
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "121853",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Des draps bleu clair",
+    "Des draps Flash McQueen",
+    "Pas de drap plat"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121856",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Jack White",
+    "Jack Black",
+    "Jack l’Éventreur"
+   ],
+   "x": true
+  },
+  {
+   "fakerHint": "",
+   "id": "121857",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Appeler son meilleur ami",
+    "Appeler sa grand-mère",
+    "Appeler son autre grand-mère"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121859",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Monter un étalon",
+    "Monter un tigre",
+    "Monter un phacochère"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121860",
+   "starterContent": true,
+   "subcategory": "MIAM-BERK",
+   "tasks": [
+    "Du pop-corn",
+    "Une chaudrée de maïs",
+    "Un corn dog"
+   ]
+  },
+  {
+   "countrySpecific": false,
+   "fakerHint": "",
+   "id": "121862",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "The Black Eyed Peas",
+    "The Cranberries",
+    "Meat Loaf"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121864",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Faire un excès de vitesse en ambulance",
+    "Faire un excès de vitesse en Wienermobile",
+    "Faire un excès de vitesse en corbillard"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121866",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Se faire pincer les fesses",
+    "Se faire pincer les joues",
+    "Se faire pincer le téton"
+   ],
+   "x": true
+  },
+  {
+   "fakerHint": "",
+   "id": "121870",
+   "starterContent": true,
+   "subcategory": "MIAM-BERK",
+   "tasks": [
+    "Un tatouage sur l’avant-bras",
+    "Un tatouage sur le visage",
+    "Un tatouage sur les paupières"
+   ],
+   "x": true
+  },
+  {
+   "fakerHint": "",
+   "id": "121872",
+   "starterContent": true,
+   "subcategory": "COMEDIE-TRAGEDIE",
+   "tasks": [
+    "Tomber d’un canoë",
+    "Tomber amoureux sans être aimé en retour",
+    "Se faire avoir par une arnaque"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121873",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Un chien habillé comme un humain",
+    "Un chien qui mange de la nourriture humaine",
+    "Un chien qui dort dans un lit d’humain"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121874",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Une fête d’anniversaire surprise",
+    "Un caca surprise",
+    "Une demande en mariage surprise"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121875",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "La chanson « Joyeux anniversaire »",
+    "« The Piña Colada Song »",
+    "« The Song That Never Ends »"
+   ],
+   "x": true
+  },
+  {
+   "fakerHint": "",
+   "id": "121876",
+   "starterContent": true,
+   "subcategory": "MIAM-BERK",
+   "tasks": [
+    "Les boissons amères",
+    "Un petit-déjeuner sucré",
+    "Un dessert salé"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121877",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Poster son dîner",
+    "Poster sa crise de nerfs",
+    "Poster sa Ferrari"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121878",
+   "starterContent": true,
+   "subcategory": "COMEDIE-TRAGEDIE",
+   "tasks": [
+    "Votre tête, mais 5 fois plus grosse",
+    "Le Titanic, mais 5 fois plus gros",
+    "Un chat domestique, mais 5 fois plus gros"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121879",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Une télé dans la chambre",
+    "Un canapé dans la cuisine",
+    "Un squelette de 12 pieds dans le jardin"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121880",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Les canulars téléphoniques",
+    "Le sarcasme pince-sans-rire",
+    "Les blagues de pets"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121881",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Les paparazzis",
+    "Un photographe animalier",
+    "Un influenceur culinaire"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121882",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Un club de course à pied",
+    "Une boîte de nuit",
+    "Un club de lecture"
+   ],
+   "x": true
+  },
+  {
+   "fakerHint": "",
+   "id": "121883",
+   "starterContent": true,
+   "subcategory": "MIAM-BERK",
+   "tasks": [
+    "Un steak saignant",
+    "Du brocoli saignant",
+    "Du poulet saignant"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121885",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Jouer à Marco Polo",
+    "Courir autour de la piscine",
+    "Faire une bombe"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121886",
+   "starterContent": false,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Porter un jean à l’école",
+    "Porter un costume de Dracula à l’école",
+    "Porter un costume de Dracula à l’école des Dracula"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121887",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Un cheval sur un parking",
+    "Un cheval dans une écurie",
+    "Un cheval dans vos rêves"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121888",
+   "starterContent": true,
+   "subcategory": "MIAM-BERK",
+   "tasks": [
+    "Une vodka soda nature",
+    "Un Bloody Mary épicé",
+    "Un shot suivi d’un pickleback"
+   ],
+   "x": true
+  },
+  {
+   "fakerHint": "",
+   "id": "121889",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Les fans de « Star Wars »",
+    "Les fans de « Pat’ Patrouille »",
+    "Les fans du « Seigneur des anneaux »"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121890",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Voir un rat par surprise",
+    "Voir un écureuil par surprise",
+    "Voir une souris par surprise"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121892",
+   "starterContent": true,
+   "subcategory": "COMEDIE-TRAGEDIE",
+   "tasks": [
+    "Gagner au loto et mourir le lendemain",
+    "De la pluie le jour de son mariage",
+    "Une mouche dans son Chardonnay"
+   ],
+   "x": true
+  },
+  {
+   "fakerHint": "",
+   "id": "121893",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "La science-fiction",
+    "La fantasy épique",
+    "La romance"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121895",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "69",
+    "420",
+    "67"
+   ],
+   "x": true
+  },
+  {
+   "fakerHint": "",
+   "id": "121896",
+   "starterContent": true,
+   "subcategory": "COMEDIE-TRAGEDIE",
+   "tasks": [
+    "Mourir sur un lit à eau",
+    "Mourir sur un futon",
+    "Mourir sur le mont Everest"
+   ],
+   "x": true
+  },
+  {
+   "fakerHint": "",
+   "id": "121907",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Un Labubu",
+    "Une marionnette de ventriloque",
+    "Un Funko Pop"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121908",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Mettre ses légumes en conserve",
+    "Garder le T-shirt de son ex",
+    "Faire empailler son chat"
+   ],
+   "x": true
+  },
+  {
+   "fakerHint": "",
+   "id": "121909",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Les podcasts de true crime",
+    "Les vidéos de speedrun",
+    "Les danses TikTok"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121910",
+   "starterContent": true,
+   "subcategory": "COMEDIE-TRAGEDIE",
+   "tasks": [
+    "Derniers mots : « Regardez ça ! »",
+    "Derniers mots : « Je vais péter. »",
+    "Derniers mots : « Tuez-moi ! »"
+   ],
+   "x": true
+  },
+  {
+   "fakerHint": "",
+   "id": "121911",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Taguer des panneaux STOP à la bombe",
+    "Dessiner sur le Colisée",
+    "Gribouiller sur son jean"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121912",
+   "starterContent": true,
+   "subcategory": "COMEDIE-TRAGEDIE",
+   "tasks": [
+    "Une carte-cadeau",
+    "Le don de la vie",
+    "Réussir à refourguer un cadeau"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121913",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Les croisières",
+    "Les jets privés",
+    "Les gyropodes Segway"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121914",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Être le premier à quitter la fête",
+    "Être le premier debout quand l’avion atterrit",
+    "Être le premier à vivre jusqu’à 200 ans"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121915",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Les séries sur le show-business",
+    "Les films de super-héros",
+    "Les chansons sur les ex"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121916",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "« On n’a rien sans rien. »",
+    "« L’argent ne fait pas le bonheur. »",
+    "« Efface tes cookies. »"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121917",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Une ferme pédagogique",
+    "Un bassin tactile d’aquarium",
+    "Une serre aux papillons"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121918",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Arriver 3 heures en avance pour un vol",
+    "Avoir le siège côté hublot",
+    "Prendre un vol de nuit"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121919",
+   "starterContent": true,
+   "subcategory": "MIAM-BERK",
+   "tasks": [
+    "Applaudir à la fin d’un film",
+    "Applaudir quand quelqu’un casse un verre",
+    "Applaudir après un atterrissage en douceur"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121920",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Stephen Hawking",
+    "Marie Curie",
+    "Charles Darwin"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121921",
+   "starterContent": true,
+   "subcategory": "COMEDIE-TRAGEDIE",
+   "tasks": [
+    "Être banni de Disney World",
+    "Être banni d’Europe",
+    "Être banni des trains"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121922",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "L’odeur de l’essence",
+    "L’odeur du plastique brûlé",
+    "L’odeur de chien mouillé"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121923",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "La course fractionnée",
+    "Marcher en crabe",
+    "Faire la tournée des bars"
+   ],
+   "x": true
+  },
+  {
+   "fakerHint": "",
+   "id": "121924",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "L’heure du coucher",
+    "La période de Noël",
+    "Du temps pour soi"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121925",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Une enseigne de bière au néon",
+    "Un loup empaillé",
+    "Un Monet original"
+   ],
+   "x": true
+  },
+  {
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "121926",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Citer « Le Seigneur des anneaux »",
+    "Citer la Constitution",
+    "Se citer soi-même"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "121927",
+   "starterContent": true,
+   "subcategory": "MIAM-BERK",
+   "tasks": [
+    "« Passez une journée bénie. »",
+    "« Tchao ! »",
+    "« Allez, on reprend la route ! »"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "122247",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "« Ça sent le pipi. »",
+    "« Ça sent les spaghettis. »",
+    "« Smells Like Teen Spirit »"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "122249",
+   "starterContent": true,
+   "subcategory": "MIAM-BERK",
+   "tasks": [
+    "Du jambon dans un sandwich",
+    "Du jambon dans des pâtes",
+    "Du jambon dans de la gelée"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "122250",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Sauter sur un trampoline",
+    "Marcher sur un LEGO",
+    "Sauter d’une falaise"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "122254",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Des invités pour une nuit",
+    "Des colocataires étudiants",
+    "Des invités pour une semaine"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "122315",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Les attractions à chute libre",
+    "Faire la queue avant les attractions",
+    "Les attractions qui vont vite"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "122343",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Garder ses chaussures dans la cuisine",
+    "Garder ses chaussures au lit",
+    "Garder ses chaussures sous la douche"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "122370",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "The Real Housewives",
+    "Les tiny houses",
+    "La Maison de cire"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "122371",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Charli XCX",
+    "Charlie Brown",
+    "Dracaufeu"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "122373",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Shel Silverstein",
+    "Les colliers en coquillages puka",
+    "Young Sheldon"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "122374",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Les camping-cars",
+    "Le YMCA",
+    "Les bonbons gélifiés au CBD"
+   ],
+   "x": true
+  },
+  {
+   "fakerHint": "",
+   "id": "122375",
+   "starterContent": true,
+   "subcategory": "MIAM-BERK",
+   "tasks": [
+    "Transpirer en faisant du yoga",
+    "Transpirer en coupant du bois",
+    "Transpirer en jouant à Yu-Gi-Oh!"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "122376",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Un chien appelé « Justin »",
+    "Un chien appelé « Chien »",
+    "Un homme appelé « Bentley »"
+   ]
+  },
+  {
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "122377",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Un autocollant « Coexist » sur sa voiture",
+    "Un autocollant « Notorious RBG » sur sa voiture",
+    "Un autocollant du logo Punisher sur sa voiture"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "122378",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Crier en rencontrant une célébrité",
+    "Crier depuis le coffre d’une voiture",
+    "Crier directement dans votre oreille"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "122379",
+   "starterContent": true,
+   "subcategory": "COMEDIE-TRAGEDIE",
+   "tasks": [
+    "Des chaussures de bébé jamais portées",
+    "Un casque à oreilles de chat jamais porté",
+    "Une robe de mariée jamais portée"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "122380",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Les spectacles de drones lumineux",
+    "Les séries avec rires enregistrés",
+    "Les concours canins"
+   ]
+  },
+  {
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "122383",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "L’heure du coucher",
+    "Medieval Times",
+    "« …Baby One More Time »"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "122399",
+   "starterContent": true,
+   "subcategory": "MIAM-BERK",
+   "tasks": [
+    "Les rêves érotiques",
+    "Les sandwichs détrempés",
+    "Les baisers bien baveux"
+   ],
+   "x": true
+  },
+  {
+   "fakerHint": "",
+   "id": "122400",
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Les motos",
+    "Les raves dans des entrepôts",
+    "Les feux d’artifice"
+   ],
+   "x": true
+  },
+  {
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "122401",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "L’ultimate frisbee",
+    "La marche rapide",
+    "American Ninja Warrior"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "122402",
+   "starterContent": true,
+   "subcategory": "MIAM-BERK",
+   "tasks": [
+    "Les poils corporels",
+    "Les chats sans poils",
+    "Les hommes avec une queue-de-cheval"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "122414",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Transformer un homme en serpent",
+    "Transformer des serpents en un homme",
+    "Exciter un homme avec des serpents"
+   ],
+   "x": true
+  },
+  {
+   "fakerHint": "",
+   "id": "122415",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Dire « Aye aye »",
+    "Dire « Okey-dokey »",
+    "Dire « Bet »"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "122416",
+   "starterContent": true,
+   "subcategory": "MIAM-BERK",
+   "tasks": [
+    "Partager une paille",
+    "Partager une brosse à dents",
+    "Partager un compte Insta"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "122417",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Vivre au pays d’Oz",
+    "Vivre en Terre du Milieu",
+    "Vivre à Halloweentown"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "122418",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Un tatouage d’une célébrité",
+    "Une fanfiction sur une célébrité",
+    "De la chirurgie pour ressembler à une célébrité"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "122453",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Rêver qu’on tombe",
+    "Rêver qu’on est nu en public",
+    "Rêver de ses dents"
+   ],
+   "x": true
+  },
+  {
+   "fakerHint": "",
+   "id": "122455",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Un premier rendez-vous autour d’un café",
+    "Un premier rendez-vous au rodéo",
+    "Un premier rendez-vous à un mariage"
+   ],
+   "x": true
+  },
+  {
+   "fakerHint": "",
+   "id": "122457",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "ChatGPT",
+    "WALL-E",
+    "Le T-1000"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "122458",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Un fedora coûteux",
+    "Un énorme morceau de fromage en mousse",
+    "Une casquette d’une mauvaise équipe"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "122460",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Les courses de relais",
+    "Les vélos tandem",
+    "Le chant a cappella"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "122461",
+   "starterContent": true,
+   "subcategory": "MIAM-BERK",
+   "tasks": [
+    "Des marshmallows brûlés",
+    "La couleur « orange brûlé »",
+    "Une bonne vanne sur sa mère"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "122462",
+   "starterContent": true,
+   "subcategory": "MIAM-BERK",
+   "tasks": [
+    "Porter un toast au champagne",
+    "Porter un toast à l’huile d’olive",
+    "Porter un toast à l’eau"
+   ],
+   "x": true
+  },
+  {
+   "fakerHint": "",
+   "id": "122463",
+   "starterContent": true,
+   "subcategory": "COMEDIE-TRAGEDIE",
+   "tasks": [
+    "Tomber sur du gravier",
+    "Tomber dans une porcherie",
+    "Tomber sur Steve Martin"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "122464",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Boire dans un bar",
+    "Boire à un enterrement",
+    "Boire à un mariage"
+   ],
+   "x": true
+  },
+  {
+   "fakerHint": "",
+   "id": "122465",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Un humidificateur dans la chambre",
+    "Une poupée en porcelaine sur le lit",
+    "Cinq coussins décoratifs"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "122466",
+   "starterContent": true,
+   "subcategory": "COOL-PAS COOL",
+   "tasks": [
+    "Une enseigne au néon",
+    "Les lumières d’une rame de métro",
+    "Une ampoule en forme de clown"
+   ]
+  },
+  {
+   "fakerHint": "",
+   "id": "122498",
+   "starterContent": true,
+   "subcategory": "AIME-DETESTE",
+   "tasks": [
+    "Se baigner nu",
+    "Les jacuzzis d’hôtel",
+    "Les bains glacés"
+   ],
+   "x": true
+  }
+ ]
+}

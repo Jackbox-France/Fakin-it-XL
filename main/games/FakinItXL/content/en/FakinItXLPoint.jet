@@ -1,0 +1,1416 @@
+{
+ "content": [
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120534",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui vous survivra probablement à tous.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120536",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui ferait le meilleur vampire."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120537",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui a le meilleur sens de la mode."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120540",
+   "isInRoomOnly": false,
+   "task": "Pointez la dernière personne que vous avez pointée."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120544",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne la plus accro à son téléphone."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120545",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne que vous connaissez depuis le plus longtemps."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120550",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui dit probablement le plus souvent « bro »."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120558",
+   "isInRoomOnly": false,
+   "task": "Pointez du doigt la personne la plus jeune de la pièce."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120560",
+   "isInRoomOnly": false,
+   "task": "Pointez du doigt la personne la plus susceptible de posséder un pantalon en cuir."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120565",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui ferait le meilleur politicien."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120566",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne à qui vous avez confié le plus de secrets."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120567",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui danse le plus mal."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120681",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne que vous pensez la plus capable de commettre un meurtre.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120684",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne que vous pensez avoir le plus de chances de battre dans une bagarre.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120685",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne que vous mangeriez si vous vous écrasiez tous dans les Alpes.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120687",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui, selon vous, fait les meilleurs câlins."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120688",
+   "isInRoomOnly": true,
+   "task": "Pointez la personne qui sent le mieux."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120689",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne que vous soupçonnez d’avoir le plus voyagé."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120690",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne avec qui vous voudriez être coincé sur une île déserte."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120691",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne que vous soupçonnez d’être la plus nulle à ce jeu."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120693",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui vous semble la plus heureuse en général."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120694",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne à qui vous avez le plus envie de faire un high five."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120695",
+   "isInRoomOnly": false,
+   "task": "Pointez quelqu’un que vous aimeriez mieux connaître."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120696",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne que vous avez le plus envie de voir danser, danser, danser !"
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120697",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne dont le nom est le plus proche du vôtre dans l’ordre alphabétique."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120698",
+   "isInRoomOnly": true,
+   "task": "Pointez la personne qui a les plus beaux cheveux."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120699",
+   "isInRoomOnly": true,
+   "task": "Pointez la personne qui vous ressemble LE PLUS."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120700",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne que vous soupçonnez d’avoir l’âge le plus proche du vôtre."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120702",
+   "isInRoomOnly": true,
+   "task": "Pointez quelqu’un qui a les yeux de la même couleur que vous."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120703",
+   "isInRoomOnly": true,
+   "task": "Pointez une personne qui porte du rouge ou du vert."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120704",
+   "isInRoomOnly": true,
+   "task": "Pointez quelqu’un de plus petit que vous, ou pointez-vous vous-même."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120705",
+   "isInRoomOnly": false,
+   "task": "Pointez quelqu’un que vous n’avez pas encore pointé."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120706",
+   "isInRoomOnly": false,
+   "task": "Pointez quelqu’un dont vous êtes certains qu’il n’est PAS le Faker."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120707",
+   "isInRoomOnly": false,
+   "task": "Pointez la dernière personne que vous avez entendue parler."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120708",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne dont le nom est le plus difficile à épeler."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120709",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui habite le plus loin."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120710",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui a les pires goûts musicaux."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120711",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne dont les pets sentent probablement le mieux.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120712",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne la plus susceptible de gagner à Jeopardy!."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120713",
+   "isInRoomOnly": true,
+   "task": "Pointez la personne qui a les plus petits pieds."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120714",
+   "isInRoomOnly": true,
+   "task": "Pointez la personne qui porte le T-shirt le plus cool."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120715",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui jure probablement le plus.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120716",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne la plus loufoque."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120717",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui cache probablement les secrets les plus sombres.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120718",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne la plus susceptible d’avoir « un truc » pour les sirènes.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120720",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui est probablement donneuse d’organes.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120721",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui mourrait en premier dans un film d’horreur."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120722",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui se lève probablement le plus tôt."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120723",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui a probablement le plus d’e-mails non lus."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120724",
+   "isInRoomOnly": true,
+   "task": "Pointez la personne qui porte le moins de boutons."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120725",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui a le plus d’animaux de compagnie."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120727",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne née le plus près de 1989."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120728",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne la plus susceptible d’aller à une fête de la Renaissance."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120729",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne la plus immature."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120730",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui, si elle échangeait magiquement de corps avec vous, foutrait vraiment votre vie en l’air."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120731",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui devrait avoir sa propre émission de télé-réalité."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120733",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui a le meilleur rire."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120734",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne la plus capable de dunker au basket."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120735",
+   "isInRoomOnly": true,
+   "task": "Pointez la personne qui a la voix la plus grave."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120737",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui a probablement reçu le plus de contraventions pour excès de vitesse.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120739",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne la plus susceptible de gagner un concours d’épellation."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120740",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne que vous aimeriez le plus entendre lire un livre entier."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120741",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne que le gouvernement est le plus susceptible d’espionner.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120742",
+   "isInRoomOnly": false,
+   "task": "Pointez le plus grand fan de sport."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120767",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui a la pire mémoire."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120772",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui, selon vous, a la plus petite vessie.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120774",
+   "isInRoomOnly": false,
+   "task": "Pointez quelqu’un que vous engageriez comme videur."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120776",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne avec qui vous aimeriez le plus partager un costume de cheval pour deux."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120777",
+   "isInRoomOnly": true,
+   "task": "Pointez la personne la plus éloignée de vous."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120778",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne que vous soupçonnez d’être la plus difficile à mettre en colère."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120779",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne la plus susceptible de crier en voyant un rat."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120780",
+   "isInRoomOnly": true,
+   "task": "Pointez la personne qui a les plus jolies mains."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120781",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui lit probablement le plus."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120782",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne que vous n’avez jamais entendue péter."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120783",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne que vous voudriez dans votre équipe pour un jeu de culture générale."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120784",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui aime probablement les pires films."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120785",
+   "isInRoomOnly": true,
+   "task": "Pointez la personne la plus susceptible de se qualifier elle-même de « foodie »."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120786",
+   "isInRoomOnly": true,
+   "task": "Pointez quelqu’un qui n’a PAS les yeux marron."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120787",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne la plus susceptible de se lancer dans une longue dispute sur Internet."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120788",
+   "isInRoomOnly": true,
+   "task": "Pointez quelqu’un qui porte quelque chose au poignet."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120793",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui a le plus de bagout."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120794",
+   "isInRoomOnly": false,
+   "task": "Pointez quelqu’un qui aime probablement les chiens."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120795",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne que vous aimeriez voir dans un gros costume d’ours en peluche."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120796",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne dont vous aimeriez le plus entendre les pensées."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120797",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui aurait le plus de mal si elle devait devenir végane."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120799",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne de ce groupe à qui vous avez envoyé un message le plus récemment."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "Point at an object.",
+   "id": "120886",
+   "isInRoomOnly": true,
+   "task": "Pointez quelque chose dans la pièce qui a la couleur de votre dernier pipi.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "Point to an object in the room.",
+   "id": "120912",
+   "isInRoomOnly": true,
+   "task": "Pointez la chose la plus éloignée de la pièce sur laquelle vous pourriez cracher depuis votre place."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120913",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui n’a clairement PAS besoin d’aller en thérapie.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120914",
+   "isInRoomOnly": false,
+   "task": "Pointez le joueur qui aurait le plus l’air du pape assis dans la papamobile.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120915",
+   "isInRoomOnly": false,
+   "task": "Pointez le joueur qui n’est pas très doué à Fakin’ It."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120917",
+   "isInRoomOnly": false,
+   "task": "Pointez le joueur qui est le plus susceptible d’être encore à fond dans les cryptos, pour une raison quelconque."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "Point to a part of the room.",
+   "id": "120918",
+   "isInRoomOnly": true,
+   "task": "Pointez le meilleur endroit de cette pièce pour faire un petit pipi.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "Point to a part of the room.",
+   "id": "120919",
+   "isInRoomOnly": true,
+   "task": "Pointez l’endroit de la pièce qui aurait le plus besoin d’être nettoyé."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "Point to a part of your body.",
+   "id": "120924",
+   "isInRoomOnly": true,
+   "task": "Pointez la partie du corps que vous aimeriez LE PLUS manger dans une situation de survie.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "Point to an object.",
+   "id": "120925",
+   "isInRoomOnly": true,
+   "task": "Pointez un objet de la pièce par-dessus lequel vous pourriez sauter."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "Point at a person.",
+   "id": "120928",
+   "isInRoomOnly": true,
+   "task": "Pointez la chose la plus cassée de la pièce."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120929",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui, si le groupe était kidnappé, serait la première à développer un bon gros syndrome de Stockholm.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120930",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui a le plus de doutes sur l’alunissage.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120931",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui, selon vous, laisse les plus gros pourboires au restaurant.",
+   "x": false
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "Point at an object.",
+   "id": "120932",
+   "isInRoomOnly": true,
+   "task": "Pointez l’objet non comestible de la pièce que vous auriez le plus envie de manger."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "Point at a part of your body.",
+   "id": "120933",
+   "isInRoomOnly": true,
+   "task": "Pointez l’endroit de votre corps où vous porteriez un autocollant « J’ai voté »."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "Point at a place on your body below the chest.",
+   "id": "120934",
+   "isInRoomOnly": true,
+   "task": "Pointez l’endroit de votre jambe où un « short » devient un « pantalon »."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "Point to a part of your body.",
+   "id": "120935",
+   "isInRoomOnly": true,
+   "task": "Pointez une partie de votre corps dont quelqu’un devrait faire une statue.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "Point to a part of your body.",
+   "id": "120936",
+   "isInRoomOnly": true,
+   "task": "Pointez un endroit de votre corps que vous accepteriez de faire percer par un inconnu sur un parking.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120937",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne la plus susceptible de voir un graffiti dans les toilettes et de penser : « Mouais, il n’a pas tort. »"
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "Point to a part of your body.",
+   "id": "120938",
+   "isInRoomOnly": true,
+   "task": "Pointez la partie la plus chatouilleuse de votre corps."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "Point to an object.",
+   "id": "120939",
+   "isInRoomOnly": true,
+   "task": "Pointez quelque chose dans la pièce que vous pourriez voler sans que personne ne s’en rende compte pendant des semaines."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "Point to an object in room.",
+   "id": "120940",
+   "isInRoomOnly": true,
+   "task": "Pointez un endroit de la pièce où vous lanceriez une grenade dégoupillée.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120982",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui serait la meilleure amie de SATAN !",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "120983",
+   "isInRoomOnly": false,
+   "task": "Pointez le joueur qui mangerait, ou A DÉJÀ mangé, de la viande de cheval.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120984",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui est mûre pour une crise de la quarantaine.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "Point at a part of your body.",
+   "id": "120989",
+   "isInRoomOnly": true,
+   "task": "Pointez un endroit de votre corps où vos poils ou cheveux sont assez longs pour être tressés."
+  },
+  {
+   "appearance": "LATE",
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "120991",
+   "isInRoomOnly": false,
+   "task": "Pointez le joueur qui mangerait le plus de pâtée humide pour chien pour 5 $."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "120996",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne la plus contrariée par la faute de grammaire dans cette phrase."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "120998",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui serait la plus insupportable si elle était invisible.",
+   "x": false
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121001",
+   "isInRoomOnly": false,
+   "task": "Pointez le joueur que vous aimeriez le plus adopter et élever comme votre propre enfant."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "Point to an object in the room.",
+   "id": "121004",
+   "isInRoomOnly": true,
+   "task": "Pointez quelque chose que vous accepteriez de lécher TOUT DE SUITE.",
+   "x": false
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121005",
+   "isInRoomOnly": false,
+   "task": "Pointez le joueur qui possède les organes les plus impeccables et les plus précieux.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121006",
+   "isInRoomOnly": false,
+   "task": "Pointez le joueur que vous pensez pouvoir battre le plus facilement dans un combat en cage."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121007",
+   "isInRoomOnly": false,
+   "task": "Pointez le joueur à qui vous mentez le plus, dans ce jeu OU dans la vraie vie."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121008",
+   "isInRoomOnly": false,
+   "task": "Pointez le joueur qui dégage le plus d’énergie de « Karen » au restaurant."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121009",
+   "isInRoomOnly": false,
+   "task": "Pointez le joueur qui fouille probablement le plus dans les armoires à pharmacie des autres.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121010",
+   "isInRoomOnly": false,
+   "task": "Pointez le joueur qui est le plus susceptible de ne pas porter de sous-vêtements en ce moment.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121012",
+   "isInRoomOnly": false,
+   "task": "Pointez le joueur le plus susceptible d’être un enfant dans le corps d’un adulte, façon « Big »."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "Point at an object.",
+   "id": "121013",
+   "isInRoomOnly": true,
+   "task": "Pointez l’objet de la pièce qui a le plus de chances d’être possédé."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "Point at someone strongly.",
+   "id": "121014",
+   "isInRoomOnly": true,
+   "task": "Pointez quelqu’un de façon très dramatique."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121016",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne la plus susceptible de se faire embarquer dans un système de « marketing multiniveau ».",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121017",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne que vous choisiriez en premier pour porter votre cercueil.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121018",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui en sait plus sur les évolutions de Pokémon que sur ses finances personnelles.",
+   "x": false
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121019",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Pointez le joueur le plus susceptible de voler des trucs au travail.",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "121021",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne la plus accro à Internet.",
+   "x": false
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121030",
+   "isInRoomOnly": false,
+   "task": "Pointez le joueur qui possède un animal de compagnie dont vous n’arrivez PAS à croire qu’il soit encore vivant.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121031",
+   "isInRoomOnly": false,
+   "task": "Pointez le joueur qui profite vraiment du capitalisme tardif.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121032",
+   "isInRoomOnly": false,
+   "task": "Pointez le joueur qui a probablement envoyé un DM à une célébrité sur Insta."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121036",
+   "isInRoomOnly": false,
+   "task": "Pointez le joueur le plus susceptible de programmer deux rendez-vous amoureux à la même heure, façon Madame Doubtfire.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "countrySpecific": false,
+   "fakerHint": "",
+   "id": "121038",
+   "isInRoomOnly": false,
+   "task": "Pointez le joueur qui vendrait son premier-né pour avoir une chance de devenir célèbre sur Instagram."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "Point to more than one person.",
+   "id": "121044",
+   "isInRoomOnly": true,
+   "task": "Pointez la personne la plus susceptible de se retrouver prise dans une toile de clairvoyance assistée par des araignées.",
+   "x": false
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "Point at a piece of clothing.",
+   "id": "121046",
+   "isInRoomOnly": true,
+   "task": "Vous allez tous échanger vos vêtements ! Pointez le vêtement que vous espérez récupérer.",
+   "x": false
+  },
+  {
+   "appearance": "MID-ROUND",
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "121047",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui serait la plus partante pour déterrer la tombe d’Abraham Lincoln.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121049",
+   "isInRoomOnly": false,
+   "task": "Pointez le joueur qui est probablement beaucoup trop enthousiaste à propos de tout ce qui touche à l’IA.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121051",
+   "isInRoomOnly": false,
+   "task": "Pointez le joueur le plus susceptible de commander une boisson extrêmement pénible à préparer au bar.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121053",
+   "isInRoomOnly": false,
+   "task": "Pointez le joueur le plus susceptible d’abandonner complètement sa vraie vie pour participer à The Bachelor.",
+   "x": false
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "121177",
+   "isInRoomOnly": false,
+   "task": "Pointez le joueur qui ferait le gourou de secte le plus sexy et charismatique.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121178",
+   "isInRoomOnly": false,
+   "task": "Pointez le joueur le plus susceptible d’essayer de faire des cochonneries dans des montagnes russes.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "121276",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne la plus susceptible de se faire un nom dans le théâtre amateur."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122056",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne la plus susceptible de vraiment glisser sur une peau de banane."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122057",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne la plus susceptible d’être un véritable crack aux échecs."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122058",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui adopterait un animal « errant » sans jamais appeler le propriétaire indiqué sur sa médaille."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122059",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui serait la meilleure cible pour une arnaque en ligne."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122060",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui a assez d’assurance pour assumer un tatouage sur le visage.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122061",
+   "isInRoomOnly": false,
+   "task": "Pointez le joueur qui serait un horrible négociateur d’otages.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122062",
+   "isInRoomOnly": false,
+   "task": "Pointez le joueur qui vous balancerait aux flics après un braquage."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122063",
+   "isInRoomOnly": false,
+   "task": "Pointez un extraverti."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122064",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne la plus susceptible d’avoir déjà participé à une séance de spiritisme."
+  },
+  {
+   "appearance": "EARLY",
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "122065",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne la plus susceptible de dépenser plus de 2 000 $ en billets de concert."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122066",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui demandait probablement PLUS de devoirs à son professeur."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122067",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui pleure à grosses larmes devant les films d’animation."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122068",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui boit BEAUCOUP TROP d’eau."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122069",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui a un métier que personne ne comprend vraiment."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122070",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne dont on voit tout de suite qu’elle voulait toujours être en tête du rang à l’école primaire."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122071",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne que vous trouvez la plus semblable à vous."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122072",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui vous surprendrait le moins si vous appreniez qu’elle appartient secrètement à la famille royale."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122073",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne que vous appelleriez pour régler un petit problème de menuiserie."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122074",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne que vous connaissez depuis le plus longtemps."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122075",
+   "isInRoomOnly": false,
+   "task": "Pointez le joueur le plus susceptible d’accepter volontairement d’être transformé en vampire."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "122176",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Pointez le joueur qui, de façon agaçante, connaît probablement encore son score au SAT.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "Point at an object.",
+   "id": "122180",
+   "isInRoomOnly": true,
+   "starterContent": true,
+   "task": "Pointez un objet de la pièce que vous utiliseriez comme arme si une battle royale éclatait.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "Point at a part of your body.",
+   "id": "122181",
+   "isInRoomOnly": true,
+   "starterContent": true,
+   "task": "Pointez un endroit de votre corps où vous renversez souvent des choses."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "Point to an area in the room.",
+   "id": "122209",
+   "isInRoomOnly": true,
+   "starterContent": true,
+   "task": "Pointez l’endroit le plus dramatique de la pièce où un fantôme pourrait apparaître."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122210",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Pointez le joueur qui, selon vous, mourrait en premier lors d’une attaque de Godzilla."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122211",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Pointez la personne qui ressent le plus l’appel de la mer."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122212",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Pointez le joueur qui peut résoudre ce calcul mental le plus vite : (34 x 5)/2 = ???"
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122213",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Pointez le joueur que vous imaginez le mieux essayer de commencer une nouvelle vie comme agriculteur.",
+   "x": false
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122214",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Pointez la personne la plus susceptible d’envisager de se faire cryogéniser.",
+   "x": false
+  },
+  {
+   "appearance": "EARLY",
+   "countrySpecific": true,
+   "fakerHint": "",
+   "id": "122216",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Pointez la personne qui ferait un conjoint idéal pour un président.",
+   "x": false
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122217",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Pointez la personne que vous accepteriez le plus volontiers comme dictateur.",
+   "x": true
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122220",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Pointez le joueur qui pense que les protagonistes du film Parasite sont les riches."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122228",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Pointez le joueur qui tricherait à ce jeu s’il le pouvait."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122229",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne qui a probablement un tatouage caché.",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122235",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Pointez l’« alpha » de ce groupe."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122450",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Pointez la personne qui possède probablement un coussin péteur."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122451",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Pointez la personne la plus susceptible de rappeler au professeur de ramasser les devoirs."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122452",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Pointez la personne qui quittait probablement toujours les soirées pyjama en premier."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122509",
+   "isInRoomOnly": false,
+   "starterContent": true,
+   "task": "Pointez le joueur le plus susceptible de payer avec de l’argent réel pour acheter un chapeau dans un jeu vidéo."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122510",
+   "isInRoomOnly": false,
+   "starterContent": false,
+   "task": "Pointez le joueur qui a probablement un million d’onglets ouverts sur son ordinateur."
+  },
+  {
+   "appearance": "LATE",
+   "fakerHint": "",
+   "id": "122511",
+   "isInRoomOnly": false,
+   "task": "Pointez le joueur dont l’écran de téléphone est probablement dans le pire état."
+  },
+  {
+   "appearance": "EARLY",
+   "fakerHint": "",
+   "id": "122513",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne la plus susceptible d’écouter encore la radio traditionnelle."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122514",
+   "isInRoomOnly": false,
+   "task": "Pointez le joueur qui panique probablement le plus en avion."
+  },
+  {
+   "appearance": "MID-ROUND",
+   "fakerHint": "",
+   "id": "122516",
+   "isInRoomOnly": false,
+   "task": "Pointez la personne la plus susceptible de faire une crise après avoir perdu à un jeu de société."
+  }
+ ]
+}

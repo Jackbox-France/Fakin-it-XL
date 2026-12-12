@@ -1,0 +1,1418 @@
+{
+ "content": [
+  {
+   "fakerTasks": [
+    "Un homme ou une femme politique.",
+    "Quelqu’un mort dans des circonstances mystérieuses.",
+    "Quelqu’un avec qui vos grands-parents sont d’accord."
+   ],
+   "id": "121043",
+   "tasks": [
+    "Une personnalité publique controversée.",
+    "Quelqu’un que certaines personnes admirent.",
+    "Quelqu’un avec qui vous êtes d’accord."
+   ],
+   "x": true
+  },
+  {
+   "fakerTasks": [
+    "Un animal souvent empaillé.",
+    "Un animal ou un événement souvent transformé en mème.",
+    "Quelque chose utilisé pour soigner une maladie infantile."
+   ],
+   "id": "121076",
+   "tasks": [
+    "Quelque chose de doux et câlin !",
+    "Quelque chose de drôle !",
+    "Quelque chose de délicieux !"
+   ],
+   "x": false
+  },
+  {
+   "fakerTasks": [
+    "Le sujet parfait pour une aquarelle.",
+    "Une compétence difficile que vous aimeriez apprendre un jour.",
+    "Un salut militaire classique."
+   ],
+   "id": "121124",
+   "tasks": [
+    "Le décor le plus sexy pour une photo de profil.",
+    "Le plus gros signal d’alarme sur un profil de rencontre.",
+    "La première chose que vous enverriez en DM à quelqu’un après avoir matché sur une appli de rencontre."
+   ],
+   "x": true
+  },
+  {
+   "fakerTasks": [
+    "Quelque chose qui laissera vraiment une tache.",
+    "La première chose à dire lors d’un entretien d’embauche.",
+    "Un adjectif pour décrire une sauce brune."
+   ],
+   "id": "121126",
+   "tasks": [
+    "Quelque chose qu’il serait amusant de s’étaler partout sur le corps.",
+    "Une salutation qu’on peut dire de façon sexy.",
+    "Un adjectif décrivant la consistance idéale d’un caca."
+   ],
+   "x": true
+  },
+  {
+   "fakerTasks": [
+    "Un vêtement confortable pour un jour de pluie.",
+    "Un tour de magie facile.",
+    "Une personnalité publique inspirante."
+   ],
+   "id": "121128",
+   "tasks": [
+    "Un vêtement dans lequel vous vous sentez sexy.",
+    "Une façon d’attirer l’attention de quelqu’un dans un bar.",
+    "La célébrité parfaite pour vous aider à draguer."
+   ],
+   "x": true
+  },
+  {
+   "fakerTasks": [
+    "La partie la plus effrayante d’un vampire.",
+    "La première chose que vous remarquez chez quelqu’un de canon.",
+    "Une partie peu appétissante d’un poulet."
+   ],
+   "id": "121134",
+   "tasks": [
+    "La partie la plus sexy d’un vampire.",
+    "La partie la plus sexy de Frankenstein.",
+    "La partie la plus sexy de la Créature du marais."
+   ],
+   "x": true
+  },
+  {
+   "fakerTasks": [
+    "Une insulte que vous lanceriez à quelqu’un dans les embouteillages.",
+    "Une partie de l’appareil reproducteur.",
+    "Un animateur ou une animatrice de matinale ou de talk-show."
+   ],
+   "id": "121135",
+   "starterContent": false,
+   "tasks": [
+    "Quelque chose généralement bipé à la télé.",
+    "Quelque chose généralement flouté à la télé.",
+    "Quelque chose que vous aimeriez voir disparaître de la télé."
+   ],
+   "x": true
+  },
+  {
+   "fakerTasks": [
+    "Un bijou qu’un membre de la royauté pourrait porter.",
+    "Un film avec un animal parlant insupportable.",
+    "La partie d’un éléphant capable de faire le plus de dégâts."
+   ],
+   "id": "121165",
+   "tasks": [
+    "Le plus gros bijou que vous accepteriez de porter.",
+    "Le pire film à regarder avec des gens que vous connaissez mal.",
+    "La partie la plus sexy d’un éléphant."
+   ],
+   "x": true
+  },
+  {
+   "fakerTasks": [
+    "Quelque chose que vous collectionneriez si vous aviez le temps.",
+    "Un loisir que vous imaginez apprécié par les gens ennuyeux.",
+    "Quelque chose qui vous pousserait à déménager d’un appartement."
+   ],
+   "id": "121166",
+   "tasks": [
+    "La chose LA PLUS prétentieuse à collectionner.",
+    "Un loisir que vous commenceriez pour rencontrer un partenaire potentiel.",
+    "Quelque chose qui vous ferait penser qu’une maison est hantée."
+   ],
+   "x": false
+  },
+  {
+   "fakerTasks": [
+    "Une cause que vous trouvez un peu ridicule.",
+    "Une institution avec laquelle vous avez régulièrement affaire.",
+    "Une technologie ancienne ou dangereuse."
+   ],
+   "id": "121167",
+   "tasks": [
+    "Une cause pour laquelle vous participeriez à une course de 5 km.",
+    "Une institution à laquelle vous ne faites pas confiance.",
+    "Quelque chose qui, selon vous, devrait être démantelé."
+   ],
+   "x": false
+  },
+  {
+   "fakerTasks": [
+    "Le prénom d’un personnage féminin des Soprano.",
+    "Un événement dramatique courant dans Les Soprano.",
+    "Un crime que Tony Soprano a forcément commis."
+   ],
+   "id": "121168",
+   "tasks": [
+    "Un prénom que pourrait avoir une tante éloignée.",
+    "Un secret de famille courant.",
+    "Un crime que vous croiriez votre cousin capable d’avoir commis."
+   ],
+   "x": false
+  },
+  {
+   "fakerTasks": [
+    "Quelque chose que vous criez à votre animal de compagnie.",
+    "Une nouvelle tendance que suivent les ados.",
+    "Un article que vous vous sentiriez bizarre d’acheter chez CVS."
+   ],
+   "id": "121169",
+   "tasks": [
+    "Quelque chose que vous criez pour attirer l’attention de quelqu’un.",
+    "Quelque chose qu’il ne faut pas faire dans les toilettes d’un avion.",
+    "Un objet utilisé pour assurer l’hygiène des humains."
+   ],
+   "x": false
+  },
+  {
+   "fakerTasks": [
+    "Une chanson populaire pour danser un slow quand vous étiez ados.",
+    "Une chanson que vous associez aux montages tristes.",
+    "Votre chanson préférée de Britney Spears."
+   ],
+   "id": "121170",
+   "tasks": [
+    "Une chanson idéale pour faire l’amour.",
+    "Une chanson idéale pour rendre son dernier souffle.",
+    "Une chanson idéale pour planter votre Subaru."
+   ],
+   "x": true
+  },
+  {
+   "fakerTasks": [
+    "Un véhicule qui explosera certainement dans le futur.",
+    "Une institution ou une idée moderne.",
+    "Un endroit où vous chercheriez un objet perdu."
+   ],
+   "id": "121171",
+   "tasks": [
+    "Un véhicule qui sera important dans le futur.",
+    "Quelque chose que vous auriez préféré que l’humanité n’invente jamais.",
+    "La prochaine chose dans laquelle un grand porte-conteneurs va se retrouver coincé."
+   ],
+   "x": false
+  },
+  {
+   "fakerTasks": [
+    "Une partie du corps que vous trouvez délicate.",
+    "Une partie du corps qui vous donne soif.",
+    "Une partie de votre corps qui vieillira mal."
+   ],
+   "id": "121175",
+   "tasks": [
+    "Une partie du corps que vous touchez quand vous flirtez.",
+    "Une partie du corps que vous touchez quand vous êtes amoureux.",
+    "Une partie du corps que le médecin doit toucher."
+   ],
+   "x": true
+  },
+  {
+   "fakerTasks": [
+    "Un pays d’Europe.",
+    "Un sport pratiqué au lycée.",
+    "Une couleur qui décrit votre humeur actuelle."
+   ],
+   "id": "121988",
+   "starterContent": true,
+   "tasks": [
+    "Un pays que vous voulez visiter.",
+    "Votre sport olympique préféré.",
+    "Une couleur présente sur le haut que vous portez en ce moment."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Quelque chose que vous détestez dans une salade.",
+    "Une période de l’année que vous n’aimez pas.",
+    "Des mots imprimés sur un T-shirt que vous possédez."
+   ],
+   "id": "121990",
+   "starterContent": true,
+   "tasks": [
+    "Votre légume préféré.",
+    "Votre deuxième fête ou saison préférée.",
+    "Un ou plusieurs mots que vous avez envoyés dans un message cette semaine."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Un pays où vous n’êtes jamais allés mais que vous rêvez de visiter.",
+    "Un film que vous citez tout le temps.",
+    "Un instrument dans « Pierre et le Loup »."
+   ],
+   "id": "121994",
+   "starterContent": true,
+   "tasks": [
+    "Un pays dont vous savez écrire le nom.",
+    "Un film que vous regardiez souvent quand vous étiez plus jeunes.",
+    "Un instrument dont vous aimeriez savoir jouer."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Un cadeau que vous avez reçu pour votre dernier anniversaire.",
+    "Une voiture vraiment nulle.",
+    "Quelque chose que vous avez envie de crier à votre patron."
+   ],
+   "id": "122002",
+   "starterContent": true,
+   "tasks": [
+    "Un objet utile à avoir dans un abri antiatomique.",
+    "Votre première voiture.",
+    "Quelque chose que vous pourriez crier quand vous êtes énervés au volant."
+   ],
+   "x": true
+  },
+  {
+   "fakerTasks": [
+    "Votre couleur de crayon préférée.",
+    "Un personnage figurant sur une affiche de film que vous auriez pu avoir enfant.",
+    "Le nom de quelqu’un dans cette pièce."
+   ],
+   "id": "122007",
+   "starterContent": true,
+   "tasks": [
+    "Un parfum de bougie qui vous plairait.",
+    "Un personnage de film que vous trouvez vraiment flippant.",
+    "Quelqu’un qui, selon vous, a une très belle voix."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Un restaurant où vous emmèneriez quelqu’un pour un rendez-vous amoureux.",
+    "Le magasin où vous achetez vos sous-vêtements.",
+    "Un métier que vous ne voudriez jamais exercer."
+   ],
+   "id": "122012",
+   "starterContent": true,
+   "tasks": [
+    "Une chaîne de restaurants que vous aimez.",
+    "Un magasin où vous faites souvent des achats.",
+    "Votre premier emploi."
+   ],
+   "x": true
+  },
+  {
+   "fakerTasks": [
+    "Le dernier type d’animal dont vous avez reçu une vidéo mignonne.",
+    "Votre aliment préféré au petit-déjeuner.",
+    "Une activité amusante à faire un samedi soir."
+   ],
+   "id": "122015",
+   "starterContent": true,
+   "tasks": [
+    "Un animal qui vous met mal à l’aise.",
+    "Quelque chose que votre partenaire doit absolument aimer pour que votre relation fonctionne.",
+    "Votre activité de plein air préférée."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "La dernière chose que vous avez offerte à quelqu’un.",
+    "Quelque chose pour lequel les gens reçoivent des trophées.",
+    "Un mois qui ne se termine PAS par « r » ou « y »."
+   ],
+   "id": "122016",
+   "starterContent": true,
+   "tasks": [
+    "La dernière chose que vous vous êtes fait livrer chez vous.",
+    "La compétence que vous rêveriez de posséder.",
+    "Votre mois préféré."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Une série télé qui devrait être adaptée au cinéma.",
+    "Le nom d’un aliment amusant à prononcer.",
+    "Un aliment pour lequel certaines personnes dépensent beaucoup d’argent."
+   ],
+   "id": "122017",
+   "starterContent": true,
+   "tasks": [
+    "Une série télé dont tout le monde parle mais que vous n’avez PAS vue.",
+    "Votre deuxième garniture de pizza préférée.",
+    "Un aliment qui vous donne la nausée."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Un bon métier à exercer si vous voulez vous lancer en politique.",
+    "Un magazine qu’on voit toujours dans les salles d’attente des médecins.",
+    "Un livre qui a été adapté en un excellent film."
+   ],
+   "id": "122018",
+   "starterContent": true,
+   "tasks": [
+    "Un métier que vous vouliez faire enfant.",
+    "Votre magazine préféré quand vous étiez enfants.",
+    "Un livre que vous adoriez enfant."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Une série télé mauvaise mais que vous adorez quand même.",
+    "Une langue que vous pensez difficile à apprendre.",
+    "Un type d’exercice physique que vous détestez faire."
+   ],
+   "id": "122019",
+   "starterContent": true,
+   "tasks": [
+    "La série télé que vous trouvez la pire.",
+    "Votre cuisine étrangère préférée.",
+    "Quelque chose que vous pourriez faire quand vous vous ennuyez."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Un nom que vous donneriez à votre prochain animal de compagnie.",
+    "Une célébrité que vous avez rencontrée.",
+    "Un aliment qui coule souvent partout."
+   ],
+   "id": "122020",
+   "starterContent": true,
+   "tasks": [
+    "Un prénom cool que vous aimeriez avoir.",
+    "Une célébrité que vous n’aimez pas beaucoup.",
+    "Quelque chose que vous avez mangé aujourd’hui."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Un objet qui se trouve actuellement dans votre voiture.",
+    "Une prise de catch, probablement.",
+    "Une activité que vos grands-parents pourraient apprécier."
+   ],
+   "id": "122021",
+   "starterContent": true,
+   "tasks": [
+    "Un objet que vous pourriez utiliser pour tuer quelqu’un.",
+    "Un euphémisme pour parler de sexe.",
+    "La meilleure activité pour terminer un rendez-vous amoureux."
+   ],
+   "x": true
+  },
+  {
+   "fakerTasks": [
+    "Une bonne habitude que vous pensez avoir.",
+    "Le nom de famille d’un chanteur ou d’une chanteuse que vous aimez.",
+    "L’âge qu’il faut avoir pour se présenter à une élection locale."
+   ],
+   "id": "122022",
+   "starterContent": true,
+   "tasks": [
+    "Une habitude que vous trouvez attirante chez les autres.",
+    "Le nom d’une rue que vous connaissez ou dans laquelle vous avez vécu.",
+    "L’âge idéal pour avoir son premier baiser."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Un objet que vous emporteriez pour partir à l’aventure.",
+    "Un accessoire qu’un agent secret pourrait porter.",
+    "Quelque chose que vous crieriez à un intrus."
+   ],
+   "id": "122023",
+   "starterContent": true,
+   "tasks": [
+    "Un objet que vous emporteriez pour un road trip.",
+    "Un accessoire que vous aimeriez commencer à porter.",
+    "Un mot ou une phrase qu’on pourrait voir sur un autocollant de voiture."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Un animal de compagnie incroyablement agaçant.",
+    "Quelque chose qui se périme toujours avant que vous ayez fini de le consommer.",
+    "Le prénom de quelqu’un que vous détestez."
+   ],
+   "id": "122116",
+   "tasks": [
+    "Un animal de compagnie qui demande beaucoup de soins.",
+    "Quelque chose que vous achetez chaque fois que vous allez faire les courses.",
+    "Un prénom qui vous met mal à l’aise."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Un son de votre enfance.",
+    "Un mot qui vous donne l’air intelligent quand vous le prononcez.",
+    "Le premier personnage de fiction pour lequel vous avez eu un béguin."
+   ],
+   "id": "122117",
+   "tasks": [
+    "Un son que vous trouvez apaisant.",
+    "Un mot qui sonne le mieux quand on le crie.",
+    "Le premier personnage de fiction qui vous a vraiment fait peur."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "L’animal le plus cool.",
+    "Quelque chose que vous emportez pour un long trajet en voiture.",
+    "Une marque d’ordinateur des années 90."
+   ],
+   "id": "122118",
+   "tasks": [
+    "Un animal que vous respectez sans en avoir peur.",
+    "Quelque chose que vous emportez dans un avion.",
+    "Votre marque d’ordinateur préférée."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Votre boisson préférée à siroter lors d’une soirée.",
+    "Quelque chose que vous pourriez oublier dans un bar.",
+    "Une chanson qui vous rappelle un chagrin d’amour."
+   ],
+   "id": "122119",
+   "tasks": [
+    "Votre boisson préférée à siroter le soir.",
+    "Quelque chose qui se trouve actuellement dans votre portefeuille.",
+    "Une chanson de votre adolescence."
+   ],
+   "x": true
+  },
+  {
+   "fakerTasks": [
+    "Quelque chose que vous avez déjà offert à votre mère.",
+    "Une couleur qui, selon vous, vous va bien.",
+    "Un film extrêmement effrayant."
+   ],
+   "id": "122120",
+   "tasks": [
+    "Quelque chose que les mamans adorent.",
+    "Une couleur que vous détestez.",
+    "Un film que vous aimez faire découvrir aux autres."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Quelque chose qui détrempe un sandwich.",
+    "Une fête ou réunion de famille à laquelle vous êtes obligés d’assister.",
+    "Un accompagnement qui gâche le repas."
+   ],
+   "id": "122121",
+   "tasks": [
+    "Quelque chose qui est toujours bon dans un sandwich.",
+    "Un événement qui est une perte de temps.",
+    "Votre accompagnement préféré."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Un mot qui ressemble au nom d’un médicament.",
+    "Un chanteur ou musicien qui gagne énormément d’argent.",
+    "Un mot que les « tech bros » utilisent beaucoup trop."
+   ],
+   "id": "122122",
+   "tasks": [
+    "Un mot qui sonne très science-fiction.",
+    "Un chanteur ou musicien que vous ne comprenez vraiment pas.",
+    "Un mot qui sonne très « business »."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Le moyen de transport le plus fiable.",
+    "Une activité que vous pourriez faire à la bibliothèque.",
+    "Un mot qui décrit les reptiles."
+   ],
+   "id": "122123",
+   "starterContent": true,
+   "tasks": [
+    "Un moyen de transport cool.",
+    "Une activité de votre enfance.",
+    "Un mot qui vous décrit juste après votre réveil."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "La corvée que vous aimez le moins.",
+    "Le nom d’un personnage de Shakespeare.",
+    "Quelque chose que vous associez à l’église."
+   ],
+   "id": "122162",
+   "starterContent": true,
+   "tasks": [
+    "Une façon correcte de terminer la journée.",
+    "Un bon nom pour un vaisseau spatial.",
+    "Quelque chose que vous associez à l’hiver."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Le titre d’un film qui se déroule en mer.",
+    "Votre dessert préféré.",
+    "Le nom d’une diva intemporelle."
+   ],
+   "id": "122253",
+   "starterContent": true,
+   "tasks": [
+    "Un bon nom pour un yacht.",
+    "Quelque chose auquel vous pensez avant de vous endormir.",
+    "Une personne puissante."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Une créature mythologique.",
+    "Une célébrité que vous trouvez vieille.",
+    "Un conseil simple que vous donneriez à un enfant."
+   ],
+   "id": "122301",
+   "tasks": [
+    "Une bonne mascotte pour une équipe sportive.",
+    "Quelque chose que vous pourriez voir dans un musée.",
+    "Une leçon que nous enseignent les contes de fées."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Un animal que vous trouvez dangereux.",
+    "Une sauce que vous trouvez chic.",
+    "Un personnage historique ennuyeux."
+   ],
+   "id": "122309",
+   "starterContent": true,
+   "tasks": [
+    "Un motif que vous aimeriez avoir sur votre pyjama.",
+    "Votre sauce préférée.",
+    "Votre costume d’Halloween idéal."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Un équipement sportif portable.",
+    "Un exemple d’activité que vous trouvez décadente.",
+    "Une personnalité puissante du monde de la tech."
+   ],
+   "id": "122310",
+   "starterContent": true,
+   "tasks": [
+    "Une bonne arme pour un film d’horreur.",
+    "Un exemple de soin qu’on peut s’accorder à soi-même.",
+    "Quelque chose que vous ne voudriez pas croiser dans les bois."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Le meilleur moment de la journée pour un braquage.",
+    "Une arme médiévale.",
+    "Quelque chose que vous feriez passer en douce au contrôle de sécurité d’un aéroport."
+   ],
+   "id": "122312",
+   "starterContent": true,
+   "tasks": [
+    "Le meilleur moment de la journée.",
+    "Un objet utile pour fabriquer un piège façon « Maman, j’ai raté l’avion ! ».",
+    "Quelque chose qu’on pourrait trouver dans une mallette."
+   ],
+   "x": true
+  },
+  {
+   "fakerTasks": [
+    "Un métier qui donne l’impression que quelqu’un est important.",
+    "Un type de nourriture que vous trouvez dégoûtant.",
+    "Le personnage principal d’un livre pour enfants refusé par les éditeurs."
+   ],
+   "id": "122313",
+   "starterContent": true,
+   "tasks": [
+    "Un métier que la plupart des gens trouvent utile.",
+    "Un mot qui vous fait peur.",
+    "Un bon nom pour une boîte de nuit."
+   ],
+   "x": true
+  },
+  {
+   "fakerTasks": [
+    "Un aliment meilleur servi chaud.",
+    "Une qualité admirable chez un dirigeant.",
+    "Un aliment fabriqué à partir d’un animal de ferme."
+   ],
+   "id": "122314",
+   "starterContent": true,
+   "tasks": [
+    "Un mot qui évoque le confort.",
+    "Une qualité admirable chez un ami.",
+    "Quelque chose qu’on trouve dans une ferme."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "L’animal le plus lourd que vous pourriez soulever.",
+    "Une chanson associée à une fête.",
+    "Une célébrité connue pour faire la fête."
+   ],
+   "id": "122326",
+   "starterContent": true,
+   "tasks": [
+    "La chose la plus lourde que vous pourriez soulever.",
+    "Une chanson qui sera toujours populaire.",
+    "Une « créature de la nuit »."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Quelque chose qu’on met souvent dans un sandwich.",
+    "Votre pâtisserie préférée.",
+    "Un aliment très décadent."
+   ],
+   "id": "122336",
+   "starterContent": true,
+   "tasks": [
+    "Un ingrédient qui gâche un sandwich.",
+    "Un aliment à la texture agréable.",
+    "Un aliment qu’il ne faut JAMAIS prendre au buffet."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Un prénom courant.",
+    "Le nom de famille d’une célébrité que vous aimez.",
+    "Un animal courant dans les zoos."
+   ],
+   "id": "122338",
+   "starterContent": true,
+   "tasks": [
+    "Un prénom ennuyeux.",
+    "Un nom amusant pour un chat.",
+    "Un surnom qu’un motard pourrait avoir."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Une appli de téléphone que presque tout le monde a.",
+    "Une grande personnalité politique.",
+    "Votre meilleure estimation du nombre de pouces dans un mile."
+   ],
+   "id": "122339",
+   "starterContent": true,
+   "tasks": [
+    "L’appli que vous utilisez le plus sur votre téléphone.",
+    "Une personne ou un service qui vous envoie beaucoup de messages.",
+    "Votre nombre actuel d’e-mails non lus."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Une célébrité de votre enfance.",
+    "Une coiffure des années 90.",
+    "Votre pierre de naissance, ou une pierre de naissance."
+   ],
+   "id": "122340",
+   "starterContent": true,
+   "tasks": [
+    "Une célébrité que vous trouvez sincèrement sympa.",
+    "Une coiffure que vous aimeriez essayer.",
+    "Une pierre précieuse que vous trouvez laide."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Un film actuellement au cinéma.",
+    "Une saga cinématographique qui a rapporté ÉNORMÉMENT d’argent.",
+    "Un personnage de film super cool."
+   ],
+   "id": "122344",
+   "starterContent": true,
+   "tasks": [
+    "Le dernier film que vous avez vu.",
+    "Votre saga cinématographique préférée.",
+    "Un personnage de film qui meurt."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Un organe souvent donné.",
+    "Une partie du corps que les gens se font souvent tatouer.",
+    "Un mot qu’on entend dans un cabinet médical."
+   ],
+   "id": "122346",
+   "starterContent": true,
+   "tasks": [
+    "Un organe sans lequel on ne peut pas vivre.",
+    "Une partie du corps que les gens musclent.",
+    "Un mot dont vous vous souvenez du cours de biologie."
+   ]
+  },
+  {
+   "countrySpecific": true,
+   "fakerTasks": [
+    "Un mot que vous associez à l’Arctique.",
+    "Un mot que vous associez à la forêt.",
+    "Un mot que vous associez à l’Oncle Sam."
+   ],
+   "id": "122347",
+   "starterContent": true,
+   "tasks": [
+    "Un mot que vous associez au Père Noël.",
+    "Un mot que vous associez à l’automne.",
+    "Un mot que vous associez au mois de juillet."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Une compétence que vous avez apprise et jamais oubliée.",
+    "Une langue étrangère courante.",
+    "Un loisir auquel vous aimeriez vous mettre."
+   ],
+   "id": "122348",
+   "starterContent": true,
+   "tasks": [
+    "Une compétence que vous avez apprise enfant.",
+    "Une langue que vous aimeriez parler.",
+    "Un loisir auquel une grand-mère pourrait se mettre."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Le nom de n’importe quel compositeur classique.",
+    "Un instrument difficile à jouer.",
+    "Un instrument de percussion inhabituel."
+   ],
+   "id": "122350",
+   "starterContent": true,
+   "tasks": [
+    "Un musicien ou une musicienne que vous trouvez talentueux.",
+    "Un instrument que vous aimez toujours entendre.",
+    "Un instrument dont vous pourriez jouer tout de suite."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Un endroit où l’on organise souvent des anniversaires d’enfants.",
+    "Un endroit où l’on peut acheter un funnel cake.",
+    "Un lieu fictif tiré d’un grand film."
+   ],
+   "id": "122352",
+   "starterContent": true,
+   "tasks": [
+    "Un endroit où il faut signer une décharge avant d’entrer.",
+    "Un endroit où l’on peut gagner des prix.",
+    "Un lieu fictif où vous aimeriez aller."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Un animal qu’on garde dans un aquarium ou un terrarium en verre.",
+    "Un animal au regard plein d’émotion.",
+    "Un animal à la majesté discrète."
+   ],
+   "id": "122403",
+   "starterContent": true,
+   "tasks": [
+    "Un animal que vous trouvez adorable.",
+    "Le plus gros connard du règne animal.",
+    "Selon vous, l’animal le plus sexy."
+   ],
+   "x": true
+  },
+  {
+   "fakerTasks": [
+    "La façon dont vous salueriez quelqu’un au Moyen Âge.",
+    "Un aliment très chic.",
+    "Un mot probablement italien."
+   ],
+   "id": "122404",
+   "starterContent": true,
+   "tasks": [
+    "Une autre façon de dire « bonjour ! »",
+    "Quelque chose que vous demandez pour votre anniversaire.",
+    "Un mot que les gens utilisent pour avoir l’air intelligent."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Une odeur dont vous vous souviendrez toujours.",
+    "Un type de vêtement que plus personne ne porte.",
+    "Un aliment qui en met généralement partout."
+   ],
+   "id": "122405",
+   "starterContent": true,
+   "tasks": [
+    "Une odeur que vous adorez.",
+    "Une tendance vestimentaire que vous aimeriez voir revenir.",
+    "Un plat que vous apporteriez à une soirée."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Un reproche à faire à un ancien ou actuel colocataire.",
+    "Un crime que vous associez à la mafia.",
+    "Un endroit où vous cacheriez un corps."
+   ],
+   "id": "122412",
+   "starterContent": true,
+   "tasks": [
+    "Une raison de rompre avec quelqu’un.",
+    "Un crime que vous tenteriez s’il n’y avait aucune conséquence.",
+    "Un endroit où vous avez déjà perdu votre téléphone ou votre portefeuille."
+   ],
+   "x": true
+  },
+  {
+   "fakerTasks": [
+    "Un personnage historique au destin tragique.",
+    "Un groupe qui fait de la musique apaisante.",
+    "Un bon nom pour une marionnette."
+   ],
+   "id": "122413",
+   "starterContent": true,
+   "tasks": [
+    "Un personnage historique qui cartonnerait sur les réseaux sociaux.",
+    "Un groupe dont certains membres vous attirent.",
+    "Le nom que vous voudriez porter dans la mafia."
+   ],
+   "x": true
+  },
+  {
+   "fakerTasks": [
+    "Le nom d’un personnage de Shakespeare.",
+    "Le nom d’un personnage des Looney Tunes.",
+    "Le nom d’une célébrité militante."
+   ],
+   "id": "122483",
+   "starterContent": true,
+   "tasks": [
+    "Un nom que vous donneriez à un personnage de fantasy ou médiéval.",
+    "Un personnage de dessin animé qui est une vraie nuisance.",
+    "Le nom d’un dirigeant politique populaire."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Un mot souvent crié pendant un match de baseball.",
+    "Un mot souvent crié sous le coup de l’excitation.",
+    "Quelque chose qu’on dit souvent lors d’une remise de diplôme universitaire."
+   ],
+   "id": "122484",
+   "starterContent": true,
+   "tasks": [
+    "Un mot souvent crié pendant un match de football.",
+    "Un mot souvent crié à la fin d’un spectacle.",
+    "Quelque chose qu’on dit souvent à de jeunes mariés."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Une figure religieuse populaire.",
+    "Quelque chose qu’on trouve souvent dans des box de stockage abandonnés.",
+    "Quelque chose que les gens collectionnent par nostalgie."
+   ],
+   "id": "122485",
+   "starterContent": true,
+   "tasks": [
+    "Quelque chose qu’on pourrait voir encadré chez un grand-père.",
+    "Quelque chose qu’on pourrait voir dans le garage d’un grand-père.",
+    "Quelque chose avec lequel un grand-père pourrait être enterré."
+   ],
+   "x": true
+  },
+  {
+   "fakerTasks": [
+    "Votre soda préféré.",
+    "Votre plat de fast-food préféré.",
+    "Votre plat épicé préféré."
+   ],
+   "id": "122486",
+   "starterContent": true,
+   "tasks": [
+    "Une boisson que vous pourriez boire cul sec si vous essayiez.",
+    "Un aliment que vous pouvez manger en une seule bouchée.",
+    "Quelque chose qu’il vaut probablement mieux boire avec du lait."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Un aliment souvent servi à la cantine.",
+    "Un animal qu’on trouve souvent dans une ferme pédagogique.",
+    "Un aliment qu’il serait bizarre de manger tout seul."
+   ],
+   "id": "122487",
+   "starterContent": true,
+   "tasks": [
+    "Un aliment qui ferait de mauvais restes.",
+    "Un type de viande que vous ne goûteriez jamais.",
+    "Quelque chose que vous étalez sur du pain."
+   ]
+  },
+  {
+   "countrySpecific": true,
+   "fakerTasks": [
+    "Un mot dans l’objet d’un e-mail que vous seriez heureux de voir.",
+    "Un État ou un pays où les gens sont détendus.",
+    "Quelque chose que vous associez au Far West."
+   ],
+   "id": "122489",
+   "starterContent": true,
+   "tasks": [
+    "Un mot dans l’objet d’un e-mail qui sent l’« arnaque ».",
+    "Quelque chose que vous associez à la « pleine conscience ».",
+    "Quelque chose traditionnellement considéré comme « macho »."
+   ],
+   "x": false
+  },
+  {
+   "fakerTasks": [
+    "Une série télé que vos parents ont peut-être regardée.",
+    "Un type d’animal dont vous en avez marre d’entendre parler.",
+    "Une phrase que vous crieriez à une soirée."
+   ],
+   "id": "122491",
+   "starterContent": true,
+   "tasks": [
+    "Une série télé que vous savez citer.",
+    "Un type d’animal qui mériterait son propre film d’animation.",
+    "Une phrase que vous feriez imprimer sur un T-shirt."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Un petit nom affectueux pour votre tout-petit.",
+    "Un animal qu’il est dégoûtant de tenir dans les mains.",
+    "Un mot qui décrit le slime."
+   ],
+   "id": "122492",
+   "starterContent": true,
+   "tasks": [
+    "Un petit nom affectueux pour votre conjoint.",
+    "Un animal de compagnie que personne ne devrait avoir.",
+    "Un bon nom pour un escargot de compagnie."
+   ],
+   "x": true
+  },
+  {
+   "fakerTasks": [
+    "Un métier pour lequel un diplôme artistique pourrait servir.",
+    "Un chanteur ou une chanteuse dont tout le monde a déjà entendu la musique.",
+    "Quelque chose dont vous supposez qu’il veut vous manger."
+   ],
+   "id": "122493",
+   "starterContent": true,
+   "tasks": [
+    "Un métier que pourrait exercer le personnage principal d’une comédie romantique.",
+    "Une personne dont vous avez vu un biopic.",
+    "Quelque chose d’effrayant dans un film d’horreur."
+   ]
+  },
+  {
+   "countrySpecific": true,
+   "fakerTasks": [
+    "Une chanson pop des années 2010.",
+    "Une chanson pop des années 90.",
+    "Une chanson qui, vous en êtes presque certains, a dépassé le milliard d’écoutes."
+   ],
+   "id": "122496",
+   "starterContent": true,
+   "tasks": [
+    "Une chanson qu’on pourrait entendre chez Marshall’s.",
+    "Une chanson que vous trouvez très agaçante.",
+    "Le titre d’une fausse chanson pop."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Un plat réconfortant populaire.",
+    "Un classique de la littérature que vous voulez lire.",
+    "Une technologie issue d’une série ou d’un film de science-fiction."
+   ],
+   "id": "122497",
+   "starterContent": true,
+   "tasks": [
+    "Un objet que tout le monde adore recevoir.",
+    "Un objet qui pourrait se trouver sur votre table de chevet.",
+    "Une technologie moderne que vous ne comprenez pas vraiment."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Un endroit horrible pour un premier rendez-vous.",
+    "Un super endroit pour l’anniversaire d’un enfant.",
+    "Un endroit qui devient VRAIMENT bondé."
+   ],
+   "id": "122500",
+   "starterContent": true,
+   "tasks": [
+    "Un endroit où vous vous attendez à attendre longtemps.",
+    "Un endroit où vous vous attendez à voir quelqu’un déguisé.",
+    "Un endroit dont les toilettes sont probablement dégoûtantes."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Une grande étape de la vie.",
+    "Un son qu’il serait étrange d’entendre à l’intérieur.",
+    "Un personnage de film que vous trouvez agaçant."
+   ],
+   "id": "122501",
+   "starterContent": true,
+   "tasks": [
+    "Un événement qui rend les gens nerveux.",
+    "Un son qui vous rendrait nerveux.",
+    "Un personnage célèbre de fiction connu pour être anxieux."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Une émission de télé-réalité avec un animateur.",
+    "Une chanson qui vous reste facilement dans la tête.",
+    "Une célébrité à peu près de votre âge."
+   ],
+   "id": "122502",
+   "starterContent": true,
+   "tasks": [
+    "Une émission de télé-réalité ou de compétition que vous pourriez gagner.",
+    "Votre chanson incontournable au karaoké.",
+    "Une célébrité à qui on vous a déjà dit que vous ressembliez."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Une caractéristique courante des chiens.",
+    "Quelque chose qui est arrivé à Forrest Gump.",
+    "Une démarche de développement personnel que vous devriez vraiment prendre au sérieux."
+   ],
+   "id": "122505",
+   "starterContent": true,
+   "tasks": [
+    "Une caractéristique courante des loups-garous.",
+    "Quelque chose qui s’est produit dans l’histoire des États-Unis.",
+    "Quelque chose que le médecin vous demande de faire."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Quelque chose que vous porteriez à l’opéra.",
+    "Un animal que vous pourriez tenir dans vos mains.",
+    "Un endroit où tout le monde prend une photo pour Instagram."
+   ],
+   "id": "122506",
+   "starterContent": true,
+   "tasks": [
+    "Un vêtement inconfortable.",
+    "Un animal dont l’évasion du zoo ne vous inquiéterait pas.",
+    "Une destination touristique surcotée."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Des sauces ou condiments qu’un fast-food pourrait proposer.",
+    "Un endroit qui devient bondé.",
+    "Un type de texture."
+   ],
+   "id": "122512",
+   "starterContent": true,
+   "tasks": [
+    "Quelque chose de dégoûtant à mettre sur une glace.",
+    "Un endroit où vous garderiez forcément vos chaussures.",
+    "Un mot répugnant qui vous fait frissonner."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Un endroit qui n’est pas votre domicile et où vous allez au moins deux fois par semaine.",
+    "Un cadeau que vous rapporteriez probablement au magasin.",
+    "Quelque chose de cool que vous possédez."
+   ],
+   "id": "122518",
+   "starterContent": true,
+   "tasks": [
+    "Un endroit génial à avoir juste à côté de chez soi.",
+    "Un bon cadeau de crémaillère.",
+    "Le seul objet que vous sauveriez dans l’incendie de votre maison."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "N’importe quel légume.",
+    "Une chaîne de fast-food.",
+    "Quelque chose que seuls les riches possèdent."
+   ],
+   "id": "122519",
+   "starterContent": true,
+   "tasks": [
+    "Un ingrédient courant dans une salade.",
+    "Une entreprise que vous seriez heureux de représenter.",
+    "Quelque chose que vous achèteriez si vous étiez trillionnaires."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Un métier que vous avez exercé à l’adolescence.",
+    "Un personnage de jeu vidéo.",
+    "Un acteur que vous admirez."
+   ],
+   "id": "122520",
+   "starterContent": true,
+   "tasks": [
+    "Un métier qui, selon vous, devrait être mieux payé.",
+    "Un personnage de jeu vidéo que votre mère connaîtrait.",
+    "Un acteur qui ferait un excellent James Bond."
+   ]
+  },
+  {
+   "countrySpecific": true,
+   "fakerTasks": [
+    "Une activité qu’on pratique généralement dehors.",
+    "Un sport ou une activité extrême dangereuse.",
+    "Un endroit où vous emmèneriez quelqu’un pour un premier rendez-vous original."
+   ],
+   "id": "122521",
+   "starterContent": true,
+   "tasks": [
+    "Une activité pour laquelle vous pourriez probablement obtenir un badge scout.",
+    "Une activité qui figure sur votre liste de choses à faire avant de mourir.",
+    "Un endroit où une classe d’école primaire pourrait aller en sortie scolaire."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Un aliment qu’on achète dans une fête foraine ou une kermesse.",
+    "Un livre que vous avez dû lire au lycée.",
+    "Le nom d’une fleur."
+   ],
+   "id": "122522",
+   "starterContent": true,
+   "tasks": [
+    "Un aliment que vous pourriez manger tous les jours.",
+    "Votre livre préféré.",
+    "Un prénom féminin populaire."
+   ]
+  },
+  {
+   "countrySpecific": false,
+   "fakerTasks": [
+    "Un sport des Jeux olympiques d’hiver.",
+    "Quelque chose qu’on peut acheter dans un magasin de bricolage.",
+    "La décennie durant laquelle vos parents sont nés."
+   ],
+   "id": "122523",
+   "starterContent": true,
+   "tasks": [
+    "Un sport dans lequel vous aimeriez être doué.",
+    "Une arme originale et emblématique pour un tueur en série.",
+    "Une période historique qui vous intéresse."
+   ],
+   "x": true
+  },
+  {
+   "fakerTasks": [
+    "Une chaîne de restaurants.",
+    "Quelque chose que les élèves apprennent à l’école primaire.",
+    "Un endroit bondé."
+   ],
+   "id": "122530",
+   "starterContent": true,
+   "tasks": [
+    "Un endroit intéressant pour un premier baiser.",
+    "Quelque chose appris à l’école qui ne vous sert pas à l’âge adulte.",
+    "Un endroit romantique pour une rencontre digne d’une comédie romantique."
+   ],
+   "x": true
+  },
+  {
+   "fakerTasks": [
+    "Quelque chose que les enfants veulent mais qu’ils ne devraient vraiment pas avoir.",
+    "Quelque chose que vous emporteriez pour un voyage à Hawaï.",
+    "Un animal qu’on pourrait voir au zoo."
+   ],
+   "id": "122531",
+   "starterContent": true,
+   "tasks": [
+    "Quelque chose que vos parents ne vous laissaient pas avoir quand vous étiez enfants.",
+    "Quelque chose que vous emporteriez pour une journée à la plage.",
+    "Un animal en lequel vous adoreriez pouvoir vous transformer à volonté."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Une odeur que vous adorez.",
+    "Une pièce de votre maison.",
+    "Un jour férié national."
+   ],
+   "id": "122532",
+   "starterContent": true,
+   "tasks": [
+    "Un parfum agréable pour une bougie.",
+    "Une pièce de votre maison où vous rangez un parapluie.",
+    "Une fête pendant laquelle les gens ont tendance à bien boire."
+   ],
+   "x": true
+  },
+  {
+   "fakerTasks": [
+    "Un animal que vous avez déjà touché.",
+    "Écrivez le nom de n’importe quel animal, puis ajoutez « man » après.",
+    "Un sujet sur lequel vous ne savez pas grand-chose."
+   ],
+   "id": "122533",
+   "starterContent": true,
+   "tasks": [
+    "Un animal qui ferait une bonne peluche.",
+    "Une nouvelle idée de méchant pour Batman.",
+    "Un sujet sur lequel vous regarderiez carrément un documentaire."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Une herbe ou une épice.",
+    "Un vêtement d’autrefois.",
+    "Un appareil électroménager courant."
+   ],
+   "id": "122534",
+   "starterContent": true,
+   "tasks": [
+    "Une herbe ou une épice qui se trouve probablement dans le mélange secret de KFC.",
+    "Un vêtement que vous pensez qu’on devrait remettre à la mode.",
+    "Un appareil électroménager pour lequel il faut faire appel à un professionnel en cas de panne."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Une boisson énergisante populaire.",
+    "Une boisson qu’une grand-mère pourrait apprécier.",
+    "Quelque chose que vous buviez enfant."
+   ],
+   "id": "122661",
+   "starterContent": true,
+   "tasks": [
+    "Une boisson que certaines personnes s’offrent comme petit plaisir.",
+    "Une boisson qui vous aide à vous détendre.",
+    "Une boisson qui vous dégoûte vraiment."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "La meilleure chose à acheter lors d’une vente de gâteaux.",
+    "Un fruit qu’on trouve souvent dans un petit-déjeuner continental.",
+    "La photo la plus récente de votre galerie."
+   ],
+   "id": "122662",
+   "starterContent": true,
+   "tasks": [
+    "Une pâtisserie ou préparation au four que vous savez faire.",
+    "Un fruit que vous seriez heureux de manger tous les jours.",
+    "Une photo qu’une mère pourrait avoir dans sa galerie."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Quelque chose que vous devez faire pour votre hygiène.",
+    "Quelque chose d’agaçant que vous devez faire pour votre travail.",
+    "Quelque chose d’agaçant que vous devez faire en tant qu’adulte."
+   ],
+   "id": "122663",
+   "starterContent": true,
+   "tasks": [
+    "Quelque chose d’agaçant que vous devez faire tous les jours.",
+    "Quelque chose d’agaçant que vous devez faire toutes les semaines.",
+    "Quelque chose d’agaçant que vous devez faire tous les ans."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Un petit commerce qu’on voit souvent dans les petites villes.",
+    "Une grande enseigne qui semble être PARTOUT.",
+    "Un commerce où cela ne vous dérangerait pas de passer un moment."
+   ],
+   "id": "122665",
+   "starterContent": true,
+   "tasks": [
+    "Un petit commerce où cela ne vous dérangerait pas de travailler.",
+    "Une grande enseigne que vous n’aimez pas.",
+    "Un commerce où vous allez chaque semaine."
+   ]
+  },
+  {
+   "countrySpecific": true,
+   "fakerTasks": [
+    "Quelque chose pour lequel les athlètes de haut niveau s’entraînent.",
+    "Un événement qui implique des bonbons ou des friandises.",
+    "Une qualité que vous aimez voir chez un candidat à la présidentielle."
+   ],
+   "id": "122666",
+   "starterContent": true,
+   "tasks": [
+    "Quelque chose pour lequel les gens s’entraînent beaucoup.",
+    "Un événement qui a lieu à l’automne.",
+    "Quelque chose pour lequel les gens peuvent recevoir des médailles."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Un parfum qui pourrait être agréable dans un chocolat.",
+    "Une matière scolaire que la plupart des gens détestent.",
+    "Un musicien ou une musicienne qui ne fera probablement pas de tournée de sitôt."
+   ],
+   "id": "122667",
+   "starterContent": true,
+   "tasks": [
+    "Un parfum qui pourrait être agréable dans un chewing-gum.",
+    "Une matière scolaire que vous utilisez vraiment beaucoup dans votre vie.",
+    "Un musicien ou une musicienne que vous adoreriez voir en concert."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Quelque chose qu’on trouverait dans un spa haut de gamme.",
+    "Un jeu auquel on pourrait jouer sur une pelouse.",
+    "Une couleur extrêmement laide."
+   ],
+   "id": "122668",
+   "starterContent": true,
+   "tasks": [
+    "Quelque chose qu’on trouverait dans un spa haut de gamme.",
+    "Un jeu auquel les retraités aiment jouer.",
+    "Une couleur au nom inhabituel."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "La dernière chose pour laquelle vous avez eu besoin d’un timbre.",
+    "Une entreprise chez laquelle vous achetez souvent des vêtements.",
+    "La dernière personne qui vous a appelé au téléphone."
+   ],
+   "id": "122669",
+   "starterContent": true,
+   "tasks": [
+    "Quelque chose que vous envoyez encore par courrier postal.",
+    "Une entreprise qui vous envoie des TONNES d’e-mails.",
+    "Une personne dont vous êtes heureux de recevoir les appels."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "Une profession qui exige de longues études.",
+    "Un auteur de livres pour enfants.",
+    "Un film qui enseigne une leçon morale ou religieuse."
+   ],
+   "id": "122670",
+   "starterContent": true,
+   "tasks": [
+    "Une profession que vous jugez digne de confiance.",
+    "Un auteur de livres pour enfants que vous admirez.",
+    "Un film souvent diffusé pendant les fêtes de fin d’année."
+   ]
+  },
+  {
+   "fakerTasks": [
+    "N’importe quel jeu Jackbox !",
+    "Une activité qui fait beaucoup transpirer.",
+    "Une activité qui demande énormément de concentration."
+   ],
+   "id": "122671",
+   "starterContent": true,
+   "tasks": [
+    "Un jeu auquel vous pouvez jouer avec vos amis.",
+    "Une activité plus amusante quand on est nombreux.",
+    "Une activité que vous pouvez faire seul."
+   ]
+  }
+ ]
+}
